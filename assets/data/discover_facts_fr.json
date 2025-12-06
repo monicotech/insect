@@ -1,0 +1,102 @@
+[
+  {
+    "id": "fact_1",
+    "title": "Les abeilles peuvent reconnaître des visages",
+    "emoji": "👀",
+    "summary": "Les abeilles ont la capacité remarquable de reconnaître et mémoriser des visages humains.",
+    "details": "Des études scientifiques ont démontré que les abeilles peuvent apprendre à reconnaître des visages humains en utilisant les mêmes mécanismes qu'elles emploient pour identifier différentes fleurs. Elles traitent les visages comme des motifs complexes et peuvent les mémoriser pendant plusieurs jours. Cette capacité cognitive surprenante montre l'intelligence remarquable de ces petits insectes.",
+    "source": "Recherche de l'Université de Cambridge, 2005",
+    "category": "Comportement",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_2",
+    "title": "Certains scarabées naviguent à la Voie lactée",
+    "emoji": "✨",
+    "summary": "Les bousiers utilisent la Voie lactée comme boussole pour s'orienter la nuit.",
+    "details": "Les scarabées bousiers sont les premiers insectes connus à utiliser la Voie lactée pour la navigation. Quand ils roulent leurs boules de fumier, ils s'arrêtent régulièrement pour 'danser' sur leur boule, observant le ciel pour maintenir leur cap en ligne droite. Cette découverte révolutionnaire montre que même les plus petits animaux peuvent utiliser des repères astronomiques pour s'orienter.",
+    "source": "Current Biology, Université de Lund, 2013",
+    "category": "Navigation",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_3",
+    "title": "La cigale produit un son immense pour sa taille",
+    "emoji": "🦗",
+    "summary": "Le chant des cigales peut atteindre 120 décibels, soit le niveau d'un concert rock.",
+    "details": "Les cigales mâles produisent leur chant caractéristique grâce à des organes spécialisés appelés tymbales. Ces structures peuvent générer des sons atteignant 120 décibels à proximité, ce qui équivaut au bruit d'un marteau-piqueur ou d'un concert rock. C'est proportionnellement l'un des sons les plus forts du règne animal. Heureusement, les cigales ont des 'bouchons d'oreilles' naturels pour protéger leur propre audition !",
+    "source": "Journal of Experimental Biology, 2019",
+    "category": "Acoustique",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_4",
+    "title": "Les fourmis cultivent des champignons depuis 50 millions d'années",
+    "emoji": "🍄",
+    "summary": "Certaines fourmis pratiquent l'agriculture bien avant l'humanité.",
+    "details": "Les fourmis champignonnistes d'Amérique du Sud cultivent des champignons dans leurs nids depuis environ 50 millions d'années. Elles coupent des feuilles qu'elles mâchent pour créer un compost, sur lequel elles font pousser des champignons spécifiques. Ces fourmis ont même développé des antibiotiques naturels pour protéger leurs cultures des maladies. Elles sont de véritables agricultrices expertes !",
+    "source": "Proceedings of the National Academy of Sciences, 2017",
+    "category": "Agriculture",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_5",
+    "title": "Les papillons goûtent avec leurs pattes",
+    "emoji": "🦋",
+    "summary": "Les papillons ont des récepteurs gustatifs sur leurs pattes pour identifier les plantes.",
+    "details": "Les papillons femelles possèdent des chimiorécepteurs sur leurs pattes qui leur permettent de 'goûter' les feuilles en marchant dessus. Cette capacité est cruciale pour identifier les bonnes plantes hôtes où pondre leurs œufs. Chaque espèce de papillon a des préférences spécifiques, et ces récepteurs gustatifs leur permettent de faire le bon choix pour assurer la survie de leur descendance.",
+    "source": "Annual Review of Entomology, 2018",
+    "category": "Anatomie",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_6",
+    "title": "Les libellules ont une vision à 360 degrés",
+    "emoji": "👁️",
+    "summary": "Les yeux composés des libellules leur offrent une vision panoramique complète.",
+    "details": "Les libellules possèdent jusqu'à 30 000 facettes par œil, leur donnant une vision à 360 degrés et une perception exceptionnelle du mouvement. Elles peuvent voir dans presque toutes les directions simultanément et détecter des mouvements que l'œil humain ne peut percevoir. Cette vision extraordinaire fait d'elles des chasseuses redoutables avec un taux de réussite de 95% lors de leurs attaques.",
+    "source": "Nature Communications, 2017",
+    "category": "Vision",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_7",
+    "title": "Les abeilles dansent pour communiquer",
+    "emoji": "💃",
+    "summary": "La danse des abeilles indique la direction et la distance des sources de nourriture.",
+    "details": "Les abeilles ouvrières utilisent une 'danse frétillante' pour communiquer l'emplacement des fleurs à leurs sœurs. L'angle de la danse par rapport à la verticale indique la direction par rapport au soleil, tandis que la durée du frétillement indique la distance. Plus la danse dure longtemps, plus la source de nourriture est éloignée. C'est un système de communication d'une précision remarquable !",
+    "source": "Karl von Frisch, Prix Nobel 1973",
+    "category": "Communication",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_8",
+    "title": "Certains insectes survivent à la congélation",
+    "emoji": "❄️",
+    "summary": "Quelques insectes produisent des antigels naturels pour survivre à l'hiver.",
+    "details": "Certains insectes comme les chrysomèles et les tipules produisent des protéines antigel et des glycols qui empêchent la formation de cristaux de glace dans leurs cellules. Ces adaptations leur permettent de survivre à des températures de -40°C ou moins. Ils entrent dans un état de diapause où leur métabolisme ralentit drastiquement, leur permettant de passer l'hiver en état de quasi-hibernation.",
+    "source": "Annual Review of Physiology, 2016",
+    "category": "Adaptation",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_9",
+    "title": "Les termites construisent des gratte-ciels naturels",
+    "emoji": "🏗️",
+    "summary": "Les termitières peuvent atteindre 9 mètres de haut, soit 3000 fois la taille d'un termite.",
+    "details": "Les termitières géantes d'Afrique sont des merveilles d'ingénierie. Proportionnellement, c'est comme si les humains construisaient des tours de 5 kilomètres de haut ! Ces structures complexes incluent des systèmes de ventilation sophistiqués, des chambres spécialisées pour l'élevage de champignons, et des tunnels de drainage. La température à l'intérieur reste constante grâce à un système de circulation d'air passif.",
+    "source": "Journal of Theoretical Biology, 2015",
+    "category": "Architecture",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_10",
+    "title": "Les moustiques battent des ailes 800 fois par seconde",
+    "emoji": "🦟",
+    "summary": "La fréquence de battement d'ailes des moustiques crée leur bourdonnement caractéristique.",
+    "details": "Le bourdonnement agaçant des moustiques est produit par leurs ailes qui battent entre 300 et 800 fois par seconde selon l'espèce. Cette fréquence élevée leur permet de voler avec une grande maniabilité malgré leur petite taille. Fait intéressant : les moustiques mâles et femelles ont des fréquences différentes, et ils s'en servent pour se reconnaître lors de l'accouplement !",
+    "source": "Journal of Experimental Biology, 2020",
+    "category": "Vol",
+    "bookmarked": false
+  }
+]

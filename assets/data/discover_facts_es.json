@@ -1,0 +1,102 @@
+[
+  {
+    "id": "fact_1",
+    "title": "Las abejas pueden reconocer rostros",
+    "emoji": "👀",
+    "summary": "Las abejas tienen la notable capacidad de reconocer y memorizar rostros humanos.",
+    "details": "Estudios científicos han demostrado que las abejas pueden aprender a reconocer rostros humanos usando los mismos mecanismos que emplean para identificar diferentes flores. Procesan los rostros como patrones complejos y pueden memorizarlos durante varios días. Esta sorprendente capacidad cognitiva muestra la notable inteligencia de estos pequeños insectos.",
+    "source": "Investigación Universidad de Cambridge, 2005",
+    "category": "Comportamiento",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_2",
+    "title": "Algunos escarabajos navegan por la Vía Láctea",
+    "emoji": "✨",
+    "summary": "Los escarabajos peloteros usan la Vía Láctea como brújula para orientarse de noche.",
+    "details": "Los escarabajos peloteros son los primeros insectos conocidos en usar la Vía Láctea para navegación. Cuando ruedan sus bolas de estiércol, se detienen regularmente para 'bailar' sobre su bola, observando el cielo para mantener su rumbo recto. Este descubrimiento revolucionario muestra que incluso los animales más pequeños pueden usar referencias astronómicas para orientarse.",
+    "source": "Current Biology, Universidad de Lund, 2013",
+    "category": "Navegación",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_3",
+    "title": "Las cigarras producen un sonido inmenso para su tamaño",
+    "emoji": "🦗",
+    "summary": "El canto de las cigarras puede alcanzar 120 decibelios, el nivel de un concierto de rock.",
+    "details": "Las cigarras macho producen su canto característico a través de órganos especializados llamados timbales. Estas estructuras pueden generar sonidos que alcanzan 120 decibelios cerca, equivalente al ruido de un martillo neumático o concierto de rock. Es proporcionalmente uno de los sonidos más fuertes del reino animal. ¡Afortunadamente, las cigarras tienen 'tapones para los oídos' naturales para proteger su propia audición!",
+    "source": "Journal of Experimental Biology, 2019",
+    "category": "Acústica",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_4",
+    "title": "Las hormigas cultivan hongos desde hace 50 millones de años",
+    "emoji": "🍄",
+    "summary": "Algunas hormigas practican la agricultura mucho antes que la humanidad.",
+    "details": "Las hormigas cortadoras de hojas de Sudamérica han estado cultivando hongos en sus nidos durante aproximadamente 50 millones de años. Cortan hojas que mastican para crear compost, sobre el cual cultivan hongos específicos. Estas hormigas incluso han desarrollado antibióticos naturales para proteger sus cultivos de enfermedades. ¡Son verdaderas agricultoras expertas!",
+    "source": "Proceedings of the National Academy of Sciences, 2017",
+    "category": "Agricultura",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_5",
+    "title": "Las mariposas saborean con sus patas",
+    "emoji": "🦋",
+    "summary": "Las mariposas tienen receptores gustativos en sus patas para identificar plantas.",
+    "details": "Las mariposas hembra poseen quimiorreceptores en sus patas que les permiten 'saborear' las hojas caminando sobre ellas. Esta capacidad es crucial para identificar las plantas huésped correctas donde poner sus huevos. Cada especie de mariposa tiene preferencias específicas, y estos receptores gustativos les permiten hacer la elección correcta para asegurar la supervivencia de su descendencia.",
+    "source": "Annual Review of Entomology, 2018",
+    "category": "Anatomía",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_6",
+    "title": "Las libélulas tienen visión de 360 grados",
+    "emoji": "👁️",
+    "summary": "Los ojos compuestos de las libélulas les ofrecen visión panorámica completa.",
+    "details": "Las libélulas tienen hasta 30,000 facetas por ojo, dándoles visión de 360 grados y percepción excepcional del movimiento. Pueden ver en casi todas las direcciones simultáneamente y detectar movimientos que el ojo humano no puede percibir. Esta visión extraordinaria las convierte en cazadoras formidables con una tasa de éxito del 95% en sus ataques.",
+    "source": "Nature Communications, 2017",
+    "category": "Visión",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_7",
+    "title": "Las abejas bailan para comunicarse",
+    "emoji": "💃",
+    "summary": "La danza de las abejas indica la dirección y distancia de las fuentes de alimento.",
+    "details": "Las abejas obreras usan una 'danza del meneo' para comunicar ubicaciones de flores a sus hermanas. El ángulo de la danza relativo a la vertical indica dirección relativa al sol, mientras que la duración del meneo indica distancia. Cuanto más dura la danza, más lejos está la fuente de alimento. ¡Es un sistema de comunicación de precisión notable!",
+    "source": "Karl von Frisch, Premio Nobel 1973",
+    "category": "Comunicación",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_8",
+    "title": "Algunos insectos sobreviven a la congelación",
+    "emoji": "❄️",
+    "summary": "Algunos insectos producen anticongelantes naturales para sobrevivir el invierno.",
+    "details": "Algunos insectos como los escarabajos de las hojas y las típulas producen proteínas anticongelantes y glicoles que previenen la formación de cristales de hielo en sus células. Estas adaptaciones les permiten sobrevivir temperaturas de -40°C o menos. Entran en un estado de diapausa donde su metabolismo se ralentiza drásticamente, permitiéndoles pasar el invierno en un estado de cuasi-hibernación.",
+    "source": "Annual Review of Physiology, 2016",
+    "category": "Adaptación",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_9",
+    "title": "Las termitas construyen rascacielos naturales",
+    "emoji": "🏗️",
+    "summary": "Los termiteros pueden alcanzar 9 metros de altura, 3000 veces el tamaño de una termita.",
+    "details": "Los termiteros gigantes de África son maravillas de ingeniería. ¡Proporcionalmente, es como si los humanos construyeran torres de 5 kilómetros de altura! Estas estructuras complejas incluyen sistemas de ventilación sofisticados, cámaras especializadas para cultivo de hongos, y túneles de drenaje. La temperatura interior permanece constante gracias a un sistema de circulación de aire pasivo.",
+    "source": "Journal of Theoretical Biology, 2015",
+    "category": "Arquitectura",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_10",
+    "title": "Los mosquitos baten sus alas 800 veces por segundo",
+    "emoji": "🦟",
+    "summary": "La frecuencia de batido de alas de los mosquitos crea su zumbido característico.",
+    "details": "El molesto zumbido de los mosquitos es producido por sus alas que baten entre 300 y 800 veces por segundo según la especie. Esta alta frecuencia les permite volar con gran maniobrabilidad a pesar de su pequeño tamaño. ¡Dato interesante: los mosquitos macho y hembra tienen frecuencias diferentes, y las usan para reconocerse durante el apareamiento!",
+    "source": "Journal of Experimental Biology, 2020",
+    "category": "Vuelo",
+    "bookmarked": false
+  }
+]

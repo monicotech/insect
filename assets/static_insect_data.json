@@ -1,0 +1,3653 @@
+{
+  "insects": [
+    {
+      "id": "coccinella_septempunctata",
+      "name": "Coccinelle à sept points",
+      "scientificName": "Coccinella septempunctata",
+      "family": "Coccinellidae",
+      "genus": "Coccinella",
+      "article": {
+        "title": "La Coccinelle : Petit Prédateur, Grand Héros des Jardins",
+        "introduction": "Avec ses élytres rouge vif ornés de sept points noirs parfaitement symétriques, la coccinelle à sept points est bien plus qu'un simple porte-bonheur. Ce petit coléoptère de 5 à 8 mm cache derrière son apparence charmante l'un des prédateurs les plus efficaces du monde des insectes.",
+        "mainContent": [
+          {
+            "section": "Un appétit vorace au service de la nature",
+            "content": "Une seule coccinelle peut dévorer jusqu'à 150 pucerons par jour ! Au cours de sa vie, elle en consommera près de 6000. Cette prouesse fait d'elle l'alliée indispensable des jardiniers et agriculteurs du monde entier. Ses larves, ressemblant à de petits alligators noirs tachetés d'orange, sont encore plus voraces que les adultes."
+          },
+          {
+            "section": "Une stratégie de survie millénaire",
+            "content": "Quand l'hiver approche, les coccinelles se rassemblent par milliers sous les pierres, dans les fissures d'écorce ou même dans nos maisons. Cette hibernation collective leur permet de survivre aux températures glaciales. Au printemps, elles émergent affamées et prêtes à nettoyer nos jardins des parasites."
+          },
+          {
+            "section": "Des couleurs qui parlent",
+            "content": "Le rouge vif et les points noirs de la coccinelle ne sont pas là par hasard. Ces couleurs aposématiques avertissent les prédateurs : 'Attention, je suis toxique !'. En cas de danger, elle peut même sécréter un liquide jaunâtre nauséabond par ses articulations, une technique appelée saignement réflexe."
+          }
+        ],
+        "funFacts": [
+          "Les coccinelles peuvent vivre jusqu'à 3 ans, un âge vénérable pour un insecte !",
+          "Il existe plus de 6000 espèces de coccinelles dans le monde, de toutes les couleurs imaginables.",
+          "Une coccinelle bat des ailes 85 fois par seconde en vol.",
+          "Dans de nombreuses cultures, voir une coccinelle est signe de chance et de prospérité.",
+          "Les coccinelles peuvent parcourir jusqu'à 120 km pour trouver de la nourriture."
+        ],
+        "conservation": "Protégez les coccinelles en évitant les pesticides et en plantant des fleurs riches en pollen comme les fenouils et les achillées. Elles vous le rendront au centuple !",
+        "whereToFind": "Observez-les sur les rosiers, les fèves et partout où les pucerons prolifèrent. Le matin, quand la rosée perle encore sur les feuilles, est le meilleur moment pour les admirer."
+      },
+      "quickFacts": {
+        "size": "5-8 mm",
+        "lifespan": "2-3 ans",
+        "habitat": "Jardins, champs, prairies",
+        "diet": "150 pucerons par jour",
+        "status": "Bénéfique",
+        "activeMonths": "Avril à octobre"
+      }
+    },
+    {
+      "id": "vespa_crabro",
+      "name": "Frelon européen",
+      "scientificName": "Vespa crabro",
+      "family": "Vespidae",
+      "genus": "Vespa",
+      "article": {
+        "title": "Le Frelon Européen : Géant Mal-aimé aux Mille Vertus",
+        "introduction": "Avec ses 3,5 cm d'envergure et son bourdonnement impressionnant, le frelon européen inspire souvent la crainte. Pourtant, ce géant des airs est un allié précieux de nos écosystèmes, bien moins agressif que sa réputation ne le laisse croire.",
+        "mainContent": [
+          {
+            "section": "Un architecte hors pair",
+            "content": "Le nid de frelon est une merveille d'ingénierie ! Construit avec de la pâte à papier mâchée, il peut abriter jusqu'à 700 individus dans des alvéoles parfaitement hexagonales. La reine fondatrice commence seule au printemps, créant les premières cellules avec un soin méticuleux. Le nid final peut atteindre la taille d'un ballon de football."
+          },
+          {
+            "section": "Un prédateur au grand cœur",
+            "content": "Contrairement aux idées reçues, le frelon européen est un formidable régulateur naturel. Il capture mouches, moustiques, chenilles et autres insectes nuisibles pour nourrir ses larves. Un seul nid peut éliminer jusqu'à 500g d'insectes par jour ! Il participe aussi à la pollinisation en butinant la sève des arbres."
+          },
+          {
+            "section": "Moins agressif qu'on ne le pense",
+            "content": "Le frelon européen n'attaque que s'il se sent menacé ou si son nid est dérangé. Contrairement aux guêpes, il ne s'intéresse pas à nos pique-niques et préfère chasser dans la canopée. Sa piqûre, bien que douloureuse, n'est pas plus dangereuse que celle d'une guêpe commune."
+          }
+        ],
+        "funFacts": [
+          "Le frelon peut voler jusqu'à 35 km/h, plus vite qu'un cycliste en ville !",
+          "Il est actif même la nuit grâce à ses gros yeux adaptés à la faible luminosité.",
+          "Une reine peut vivre jusqu'à 1 an, tandis que les ouvrières ne vivent que quelques semaines.",
+          "Le frelon européen est en réalité moins agressif que le frelon asiatique.",
+          "Il peut porter une charge équivalente à son propre poids en vol."
+        ],
+        "conservation": "Le frelon européen est une espèce native précieuse. Si un nid vous dérange, contactez un professionnel qui pourra le déplacer plutôt que le détruire.",
+        "whereToFind": "Écoutez son bourdonnement caractéristique près des tilleuls en fleur ou observez-le chasser autour des lampadaires le soir. Gardez vos distances et admirez ce géant en action !"
+      },
+      "quickFacts": {
+        "size": "25-35 mm",
+        "lifespan": "Quelques semaines (ouvrières), 1 an (reine)",
+        "habitat": "Forêts, parcs, jardins",
+        "diet": "Insectes, sève, fruits mûrs",
+        "status": "Potentiellement dangereux mais bénéfique",
+        "activeMonths": "Avril à novembre"
+      }
+    },
+    {
+      "id": "danaus_plexippus",
+      "name": "Papillon Monarque",
+      "scientificName": "Danaus plexippus",
+      "family": "Nymphalidae",
+      "genus": "Danaus",
+      "article": {
+        "title": "Le Monarque : L'Incroyable Odyssée du Papillon Voyageur",
+        "introduction": "Imaginez un papillon de 0,5 gramme capable de parcourir 4000 kilomètres sans GPS ni boussole. Le Monarque, avec ses ailes orange flamboyantes bordées de noir, accomplit chaque année l'une des migrations les plus extraordinaires du règne animal.",
+        "mainContent": [
+          {
+            "section": "Une migration transgénérationnelle unique",
+            "content": "Le voyage du Monarque défie l'entendement : il faut quatre générations pour accomplir le cycle complet ! Les papillons qui partent du Canada en automne ne sont pas ceux qui reviendront au printemps. Seule la génération 'Mathusalem' vit assez longtemps (8 mois) pour effectuer le voyage de retour vers les forêts d'oyamels du Mexique."
+          },
+          {
+            "section": "Un GPS naturel mystérieux",
+            "content": "Comment un papillon né au Canada retrouve-t-il un arbre précis au Mexique qu'il n'a jamais vu ? Les scientifiques découvrent peu à peu ce mystère : le Monarque utilise la position du soleil, le champ magnétique terrestre et même des repères olfactifs. Ses antennes contiennent une véritable boussole biologique !"
+          },
+          {
+            "section": "Une armure chimique redoutable",
+            "content": "Les chenilles de Monarque se nourrissent exclusivement d'asclépiades, des plantes toxiques. Cette stratégie alimentaire les rend vénéneuses pour leurs prédateurs. Leurs couleurs vives - rayures noires, blanches et jaunes - avertissent : 'Ne me mangez pas, je suis toxique !'. Cette protection perdure même chez l'adulte."
+          }
+        ],
+        "funFacts": [
+          "Un Monarque peut planer sur 100 km sans battre des ailes, porté par les courants thermiques !",
+          "Les sanctuaires d'hivernage au Mexique abritent jusqu'à 1 milliard de papillons sur quelques hectares.",
+          "Le Monarque peut détecter une fleur d'asclépiade à plus de 1 km de distance.",
+          "Certains Monarques traversent le Golfe du Mexique d'une traite, soit 800 km au-dessus de l'eau !",
+          "La population de Monarques a chuté de 80% en 20 ans à cause de la disparition des asclépiades."
+        ],
+        "conservation": "Plantez des asclépiades dans votre jardin ! Ces plantes sont vitales pour la survie des Monarques. Chaque fleur compte dans leur incroyable voyage.",
+        "whereToFind": "Observez-les en septembre lors de leur migration vers le sud, souvent en groupes spectaculaires. Les jardins de fleurs sauvages et les parcs naturels sont vos meilleurs alliés pour les admirer."
+      },
+      "quickFacts": {
+        "size": "8-10 cm d'envergure",
+        "lifespan": "2-6 semaines (3 générations), 8 mois (génération migratrice)",
+        "habitat": "Prairies, jardins, zones fleuries",
+        "diet": "Nectar de fleurs, asclépiades (chenilles)",
+        "status": "Espèce protégée en déclin",
+        "activeMonths": "Mars à novembre (selon la région)"
+      }
+    },
+    {
+      "id": "apis_mellifera",
+      "name": "Abeille domestique",
+      "scientificName": "Apis mellifera",
+      "family": "Apidae",
+      "genus": "Apis",
+      "description": "L'abeille domestique est un insecte social essentiel pour la pollinisation. Elle vit en colonies organisées et produit du miel.",
+      "confidence": 0.94,
+      "characteristics": [
+        "Corps velu brun-doré",
+        "Rayures abdominales",
+        "Antennes coudées",
+        "Pattes postérieures avec corbeilles à pollen"
+      ],
+      "habitat": "Ruches, arbres creux, jardins fleuris",
+      "diet": "Nectar et pollen de fleurs",
+      "size": "12-15 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Variable selon le stade",
+        "adult": "12-15 mm (ouvrière), 15-17 mm (reine)",
+        "wingspan": "18-20 mm"
+      },
+      "distribution": {
+        "regions": ["Mondial (domestiquée)"],
+        "countries": ["Présente sur tous les continents sauf Antarctique"],
+        "climateZones": ["Tous types de climats tempérés"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "Active de mars à octobre, grappe d'hiver dans la ruche"
+      },
+      "habitatDetails": {
+        "primary": "Ruches artificielles ou naturelles",
+        "secondary": ["Jardins", "Vergers", "Prairies fleuries"],
+        "preferences": "Proximité de sources d'eau et de fleurs variées"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Extrêmement bénéfique - pollinisation, production de miel",
+        "onAnimals": "Bénéfique pour la biodiversité",
+        "onPlants": "Pollinisateur essentiel pour 80% des plantes",
+        "onEcosystem": "Pilier de l'écosystème terrestre"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Aucun contrôle - espèce protégée"],
+        "prevention": "Favoriser leur présence avec des plantes mellifères",
+        "biologicalControl": "Lutte contre les parasites (varroa, frelon asiatique)"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Faible",
+        "precautions": "Éviter les gestes brusques près des ruches",
+        "firstAid": "En cas de piqûre : retirer le dard, désinfecter, appliquer du froid",
+        "warnings": "Attention aux personnes allergiques - risque d'anaphylaxie"
+      }
+    },
+    {
+      "id": "formica_rufa",
+      "name": "Fourmi rousse des bois",
+      "scientificName": "Formica rufa",
+      "family": "Formicidae",
+      "genus": "Formica",
+      "description": "La fourmi rousse des bois est une espèce sociale qui construit d'impressionnantes fourmilières en forme de dôme dans les forêts.",
+      "confidence": 0.87,
+      "characteristics": [
+        "Couleur rousse à brun-rouge",
+        "Taille moyenne 6-9 mm",
+        "Antennes coudées",
+        "Mandibules développées"
+      ],
+      "habitat": "Forêts de conifères et mixtes",
+      "diet": "Omnivore - insectes, miellat, graines",
+      "size": "6-9 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "2-6 mm selon le stade",
+        "adult": "6-9 mm (ouvrière), 15-17 mm (reine)",
+        "wingspan": "Non applicable (aptères sauf reproducteurs)"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie du Nord"],
+        "countries": ["France", "Allemagne", "Scandinavie", "Russie"],
+        "climateZones": ["Tempéré", "Boréal", "Continental"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "Active d'avril à octobre, ralentissement hivernal"
+      },
+      "habitatDetails": {
+        "primary": "Forêts de conifères",
+        "secondary": ["Forêts mixtes", "Lisières forestières"],
+        "preferences": "Sols bien drainés, exposition sud"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Bénéfique - contrôle des ravageurs forestiers",
+        "onAnimals": "Prédateur d'insectes nuisibles",
+        "onPlants": "Aère le sol, disperse les graines",
+        "onEcosystem": "Ingénieur de l'écosystème forestier"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Aucun contrôle nécessaire - espèce bénéfique"],
+        "prevention": "Protéger les fourmilières existantes",
+        "biologicalControl": "Espèce protégée dans certaines régions"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Très faible",
+        "precautions": "Éviter de déranger les fourmilières",
+        "firstAid": "Morsure bénigne - nettoyer si irritation",
+        "warnings": "Peut projeter de l'acide formique si menacée"
+      }
+    },
+    {
+      "id": "ixodes_ricinus",
+      "name": "Tique commune",
+      "scientificName": "Ixodes ricinus",
+      "family": "Ixodidae",
+      "genus": "Ixodes",
+      "description": "La tique commune est un acarien parasite qui se nourrit du sang de mammifères et peut transmettre des maladies graves comme la maladie de Lyme.",
+      "confidence": 0.91,
+      "characteristics": [
+        "Corps ovale aplati",
+        "Couleur brun-rouge",
+        "8 pattes (adulte)",
+        "Rostre (appareil buccal) visible"
+      ],
+      "habitat": "Forêts, prairies, jardins, zones humides",
+      "diet": "Sang de mammifères, oiseaux, reptiles",
+      "size": "2-4 mm (à jeun), jusqu'à 10 mm (gorgée)",
+      "isDangerous": true,
+      "sizeInfo": {
+        "larva": "0.5 mm",
+        "adult": "2-4 mm (à jeun), 10-15 mm (gorgée)",
+        "wingspan": "Non applicable"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie occidentale", "Afrique du Nord"],
+        "countries": ["France", "Allemagne", "Suisse", "Autriche", "Scandinavie"],
+        "climateZones": ["Tempéré", "Continental", "Méditerranéen"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "Pic d'activité au printemps et automne, moins active en été chaud"
+      },
+      "habitatDetails": {
+        "primary": "Sous-bois humides, hautes herbes",
+        "secondary": ["Jardins", "Parcs", "Sentiers forestiers"],
+        "preferences": "Zones ombragées avec humidité élevée"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Très dangereux - transmission de maladies (Lyme, encéphalite)",
+        "onAnimals": "Parasite des mammifères domestiques et sauvages",
+        "onPlants": "Aucun impact direct",
+        "onEcosystem": "Vecteur de pathogènes dans la chaîne alimentaire"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Vêtements longs et clairs",
+          "Répulsifs à base de DEET",
+          "Inspection corporelle après sortie"
+        ],
+        "prevention": "Éviter les hautes herbes, rester sur les sentiers",
+        "biologicalControl": "Prédateurs naturels : oiseaux, araignées"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Très élevé",
+        "precautions": "Porter des vêtements couvrants, utiliser des répulsifs",
+        "firstAid": "Retirer avec une pince fine, désinfecter, surveiller l'apparition d'érythème migrant",
+        "warnings": "Consulter un médecin si symptômes grippaux ou éruption cutanée dans les semaines suivantes"
+      }
+    },
+    {
+      "id": "cimex_lectularius",
+      "name": "Punaise de lit",
+      "scientificName": "Cimex lectularius",
+      "family": "Cimicidae",
+      "genus": "Cimex",
+      "description": "La punaise de lit est un insecte parasite hématophage qui infeste les habitations et se nourrit du sang humain pendant le sommeil.",
+      "confidence": 0.89,
+      "characteristics": [
+        "Corps ovale et aplati",
+        "Couleur brun-rouge",
+        "Taille 4-7 mm",
+        "Antennes à 4 segments"
+      ],
+      "habitat": "Habitations humaines, hôtels, dortoirs",
+      "diet": "Sang humain exclusivement",
+      "size": "4-7 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "1-4 mm selon le stade",
+        "adult": "4-7 mm",
+        "wingspan": "Non applicable (aptère)"
+      },
+      "distribution": {
+        "regions": ["Mondial"],
+        "countries": ["Présente dans tous les pays développés"],
+        "climateZones": ["Tous climats - vit dans les habitations chauffées"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": true,
+        "details": "Active toute l'année dans les habitations chauffées"
+      },
+      "habitatDetails": {
+        "primary": "Matelas, sommiers, cadres de lit",
+        "secondary": ["Fissures murales", "Prises électriques", "Meubles"],
+        "preferences": "Proximité des zones de couchage humaines"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Nuisible - piqûres, démangeaisons, troubles du sommeil",
+        "onAnimals": "Peut piquer occasionnellement d'autres mammifères",
+        "onPlants": "Aucun impact",
+        "onEcosystem": "Parasite spécialisé sans rôle écologique notable"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Traitement thermique (60°C)",
+          "Insecticides professionnels",
+          "Aspiration minutieuse",
+          "Lavage à haute température"
+        ],
+        "prevention": "Inspection des bagages, housses anti-punaises",
+        "biologicalControl": "Aucun contrôle biologique efficace"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Faible (santé) / Élevé (nuisance)",
+        "precautions": "Inspection régulière de la literie",
+        "firstAid": "Piqûres : nettoyer, appliquer antiseptique local",
+        "warnings": "Infestation difficile à éliminer - faire appel à un professionnel"
+      }
+    },
+    {
+      "id": "musca_domestica",
+      "name": "Mouche domestique",
+      "scientificName": "Musca domestica",
+      "family": "Muscidae",
+      "genus": "Musca",
+      "description": "La mouche domestique est un diptère cosmopolite très commun dans les habitations humaines. Elle peut transmettre diverses maladies.",
+      "confidence": 0.93,
+      "characteristics": [
+        "Corps gris-noir",
+        "Yeux composés rouges",
+        "Ailes transparentes",
+        "Pattes avec ventouses"
+      ],
+      "habitat": "Habitations, fermes, décharges, zones urbaines",
+      "diet": "Matières organiques en décomposition, sucres",
+      "size": "6-8 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Asticot de 8-12 mm",
+        "adult": "6-8 mm",
+        "wingspan": "12-15 mm"
+      },
+      "distribution": {
+        "regions": ["Mondial"],
+        "countries": ["Présente sur tous les continents"],
+        "climateZones": ["Tous climats"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "Active de mars à novembre, hibernation en hiver"
+      },
+      "habitatDetails": {
+        "primary": "Cuisines, poubelles, étables",
+        "secondary": ["Jardins", "Marchés", "Restaurants"],
+        "preferences": "Zones riches en matières organiques"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Nuisible - vecteur de maladies (salmonellose, choléra)",
+        "onAnimals": "Peut transmettre des pathogènes",
+        "onPlants": "Pollinisateur mineur de certaines fleurs",
+        "onEcosystem": "Décomposeur important"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Pièges collants",
+          "Insecticides",
+          "Élimination des sources de reproduction"
+        ],
+        "prevention": "Hygiène, poubelles fermées, moustiquaires",
+        "biologicalControl": "Prédateurs naturels : araignées, oiseaux"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Modéré",
+        "precautions": "Éviter le contact avec la nourriture",
+        "firstAid": "Laver les aliments contaminés",
+        "warnings": "Vecteur potentiel de maladies digestives"
+      }
+    },
+    {
+      "id": "gryllus_campestris",
+      "name": "Grillon champêtre",
+      "scientificName": "Gryllus campestris",
+      "family": "Gryllidae",
+      "genus": "Gryllus",
+      "description": "Le grillon champêtre est un orthoptère nocturne connu pour son chant caractéristique produit par stridulation.",
+      "confidence": 0.85,
+      "characteristics": [
+        "Corps noir brillant",
+        "Antennes longues et fines",
+        "Pattes postérieures sauteuses",
+        "Élytres striés (mâle)"
+      ],
+      "habitat": "Prairies, jardins, champs, lisières",
+      "diet": "Omnivore - végétaux, petits insectes",
+      "size": "20-25 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Nymphe de 5-20 mm",
+        "adult": "20-25 mm",
+        "wingspan": "Non applicable (élytres courtes)"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie occidentale"],
+        "countries": ["France", "Espagne", "Italie", "Grèce"],
+        "climateZones": ["Tempéré", "Méditerranéen"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": false,
+        "winter": false,
+        "details": "Actif d'avril à juillet, chant nocturne"
+      },
+      "habitatDetails": {
+        "primary": "Terriers dans le sol",
+        "secondary": ["Prairies sèches", "Pelouses", "Jardins"],
+        "preferences": "Sols bien drainés, exposition ensoleillée"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Bénéfique - contrôle de petits ravageurs",
+        "onAnimals": "Proie pour oiseaux, reptiles",
+        "onPlants": "Impact négligeable",
+        "onEcosystem": "Maillon de la chaîne alimentaire"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Aucun contrôle nécessaire"],
+        "prevention": "Espèce bénéfique à préserver",
+        "biologicalControl": "Prédateurs naturels suffisants"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Espèce inoffensive et bénéfique"
+      }
+    },
+    {
+      "id": "libellula_depressa",
+      "name": "Libellule déprimée",
+      "scientificName": "Libellula depressa",
+      "family": "Libellulidae",
+      "genus": "Libellula",
+      "description": "La libellule déprimée est un odonate au corps aplati, excellent prédateur d'insectes volants près des points d'eau.",
+      "confidence": 0.88,
+      "characteristics": [
+        "Abdomen large et aplati",
+        "Ailes transparentes avec taches brunes",
+        "Gros yeux composés",
+        "Vol stationnaire"
+      ],
+      "habitat": "Étangs, mares, rivières lentes",
+      "diet": "Insectes volants (moustiques, mouches)",
+      "size": "40-45 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Naïade aquatique de 20-25 mm",
+        "adult": "40-45 mm",
+        "wingspan": "70-80 mm"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie occidentale"],
+        "countries": ["France", "Allemagne", "Royaume-Uni", "Scandinavie"],
+        "climateZones": ["Tempéré", "Continental"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": false,
+        "winter": false,
+        "details": "Vol de mai à septembre, pic en été"
+      },
+      "habitatDetails": {
+        "primary": "Zones humides avec végétation aquatique",
+        "secondary": ["Jardins avec bassin", "Canaux", "Marais"],
+        "preferences": "Eaux stagnantes ou lentes, bien ensoleillées"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Très bénéfique - contrôle des moustiques",
+        "onAnimals": "Prédateur d'insectes nuisibles",
+        "onPlants": "Aucun impact direct",
+        "onEcosystem": "Indicateur de qualité des milieux aquatiques"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Aucun contrôle - espèce protégée"],
+        "prevention": "Préserver les zones humides",
+        "biologicalControl": "Conservation des habitats aquatiques"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Espèce bénéfique à protéger"
+      }
+    },
+    {
+      "id": "lucanus_cervus",
+      "name": "Cerf-volant",
+      "scientificName": "Lucanus cervus",
+      "family": "Lucanidae",
+      "genus": "Lucanus",
+      "description": "Le cerf-volant est le plus grand coléoptère d'Europe. Le mâle possède des mandibules impressionnantes ressemblant à des bois de cerf.",
+      "confidence": 0.92,
+      "characteristics": [
+        "Grande taille (25-75 mm)",
+        "Mandibules développées (mâle)",
+        "Corps brun-noir brillant",
+        "Antennes coudées"
+      ],
+      "habitat": "Forêts de chênes, parcs anciens",
+      "diet": "Sève d'arbres (adulte), bois mort (larve)",
+      "size": "25-75 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Jusqu'à 100 mm",
+        "adult": "25-75 mm selon le sexe",
+        "wingspan": "Non applicable"
+      },
+      "distribution": {
+        "regions": ["Europe"],
+        "countries": ["France", "Allemagne", "Italie", "Europe centrale"],
+        "climateZones": ["Tempéré", "Continental"]
+      },
+      "activeSeasons": {
+        "spring": false,
+        "summer": true,
+        "autumn": false,
+        "winter": false,
+        "details": "Vol de juin à août, cycle de 3-5 ans"
+      },
+      "habitatDetails": {
+        "primary": "Vieilles forêts de chênes",
+        "secondary": ["Parcs avec vieux arbres", "Bosquets"],
+        "preferences": "Bois mort de chêne pour la reproduction"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Bénéfique - décomposition du bois mort",
+        "onAnimals": "Proie pour oiseaux et mammifères",
+        "onPlants": "Recyclage de la matière ligneuse",
+        "onEcosystem": "Espèce parapluie des forêts anciennes"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Aucun - espèce protégée"],
+        "prevention": "Conservation des vieux chênes",
+        "biologicalControl": "Protection des habitats forestiers"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Très faible",
+        "precautions": "Éviter de manipuler (pincement possible)",
+        "firstAid": "Pincement bénin - désinfecter si nécessaire",
+        "warnings": "Espèce en déclin, strictement protégée"
+      }
+    },
+    {
+      "id": "pieris_brassicae",
+      "name": "Piéride du chou",
+      "scientificName": "Pieris brassicae",
+      "family": "Pieridae",
+      "genus": "Pieris",
+      "description": "La piéride du chou est un papillon blanc commun dont la chenille peut causer des dégâts importants aux cultures de crucifères.",
+      "confidence": 0.90,
+      "characteristics": [
+        "Ailes blanches",
+        "Taches noires sur les ailes antérieures",
+        "Envergure 50-65 mm",
+        "Vol papillonnant"
+      ],
+      "habitat": "Jardins, champs cultivés, prairies",
+      "diet": "Nectar (adulte), crucifères (chenille)",
+      "size": "50-65 mm d'envergure",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Chenille de 40-45 mm",
+        "adult": "Corps de 25-30 mm",
+        "wingspan": "50-65 mm"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie", "Afrique du Nord"],
+        "countries": ["France", "Espagne", "Italie", "Maroc"],
+        "climateZones": ["Tempéré", "Méditerranéen", "Subtropical"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "2-3 générations par an, vol d'avril à octobre"
+      },
+      "habitatDetails": {
+        "primary": "Potagers et cultures de choux",
+        "secondary": ["Jardins ornementaux", "Friches", "Bords de route"],
+        "preferences": "Zones ensoleillées avec crucifères"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Nuisible aux cultures de crucifères",
+        "onAnimals": "Proie pour oiseaux et araignées",
+        "onPlants": "Pollinisateur mineur, ravageur des choux",
+        "onEcosystem": "Maillon de la chaîne alimentaire"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Ramassage manuel des chenilles",
+          "Bacillus thuringiensis",
+          "Filets de protection"
+        ],
+        "prevention": "Rotation des cultures, plantes répulsives",
+        "biologicalControl": "Prédateurs naturels : oiseaux, parasitoïdes"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune pour l'humain",
+        "firstAid": "Non applicable",
+        "warnings": "Surveiller les cultures de crucifères"
+      }
+    },
+    {
+      "id": "bombus_terrestris",
+      "name": "Bourdon terrestre",
+      "scientificName": "Bombus terrestris",
+      "family": "Apidae",
+      "genus": "Bombus",
+      "description": "Le bourdon terrestre est un hyménoptère social robuste, excellent pollinisateur actif même par temps frais.",
+      "confidence": 0.87,
+      "characteristics": [
+        "Corps velu noir et jaune",
+        "Taille robuste 15-22 mm",
+        "Vol bruyant",
+        "Corbeilles à pollen visibles"
+      ],
+      "habitat": "Jardins, prairies, lisières forestières",
+      "diet": "Nectar et pollen de fleurs variées",
+      "size": "15-22 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Variable selon le stade",
+        "adult": "15-22 mm (ouvrière), 25-30 mm (reine)",
+        "wingspan": "25-35 mm"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie occidentale"],
+        "countries": ["France", "Royaume-Uni", "Allemagne", "Scandinavie"],
+        "climateZones": ["Tempéré", "Continental", "Océanique"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "Actif de février à novembre, hibernation des reines"
+      },
+      "habitatDetails": {
+        "primary": "Nids souterrains ou en surface",
+        "secondary": ["Jardins fleuris", "Vergers", "Prairies"],
+        "preferences": "Diversité florale, abris pour nidification"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Très bénéfique - pollinisation efficace",
+        "onAnimals": "Compétition limitée avec autres pollinisateurs",
+        "onPlants": "Pollinisateur essentiel, buzz pollination",
+        "onEcosystem": "Pilier de la pollinisation des écosystèmes"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Aucun - espèce protégée"],
+        "prevention": "Favoriser avec des plantes mellifères",
+        "biologicalControl": "Conservation des sites de nidification"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Très faible",
+        "precautions": "Éviter de déranger les nids",
+        "firstAid": "Piqûre rare - appliquer du froid",
+        "warnings": "Moins agressif que les guêpes"
+      }
+    },
+    {
+      "id": "chrysoperla_carnea",
+      "name": "Chrysope verte",
+      "scientificName": "Chrysoperla carnea",
+      "family": "Chrysopidae",
+      "genus": "Chrysoperla",
+      "description": "La chrysope verte est un névroptère aux ailes délicates et transparentes. Sa larve est un prédateur vorace de pucerons.",
+      "confidence": 0.84,
+      "characteristics": [
+        "Ailes transparentes veinées",
+        "Corps vert délicat",
+        "Yeux dorés brillants",
+        "Antennes longues et fines"
+      ],
+      "habitat": "Jardins, vergers, cultures, forêts",
+      "diet": "Nectar, pollen (adulte), pucerons (larve)",
+      "size": "12-15 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Lion des pucerons 6-8 mm",
+        "adult": "12-15 mm",
+        "wingspan": "25-30 mm"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie", "Amérique du Nord"],
+        "countries": ["France", "Allemagne", "Canada", "États-Unis"],
+        "climateZones": ["Tempéré", "Continental"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "2 générations par an, hibernation adulte"
+      },
+      "habitatDetails": {
+        "primary": "Végétation dense avec pucerons",
+        "secondary": ["Jardins", "Haies", "Lisières"],
+        "preferences": "Zones riches en proies pour les larves"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Très bénéfique - lutte biologique contre pucerons",
+        "onAnimals": "Prédateur spécialisé d'insectes nuisibles",
+        "onPlants": "Protection contre les ravageurs",
+        "onEcosystem": "Régulateur naturel des populations de pucerons"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Aucun - auxiliaire précieux"],
+        "prevention": "Éviter les pesticides, maintenir la biodiversité",
+        "biologicalControl": "Utilisée en lutte biologique"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Espèce fragile à préserver"
+      }
+    },
+    {
+      "id": "forficula_auricularia",
+      "name": "Perce-oreille commun",
+      "scientificName": "Forficula auricularia",
+      "family": "Forficulidae",
+      "genus": "Forficula",
+      "description": "Le perce-oreille est un dermaptère nocturne reconnaissable à ses cerques en forme de pinces à l'extrémité de l'abdomen.",
+      "confidence": 0.91,
+      "characteristics": [
+        "Corps allongé brun-rouge",
+        "Cerques en forme de pinces",
+        "Antennes filiformes",
+        "Élytres courts"
+      ],
+      "habitat": "Jardins, sous les pierres, écorces",
+      "diet": "Omnivore - débris végétaux, petits insectes",
+      "size": "12-15 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Nymphe de 3-12 mm",
+        "adult": "12-15 mm",
+        "wingspan": "Ailes membraneuses repliées"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie", "Amérique du Nord (introduit)"],
+        "countries": ["France", "Allemagne", "Canada", "États-Unis"],
+        "climateZones": ["Tempéré", "Continental"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "Actif de mars à novembre, hibernation"
+      },
+      "habitatDetails": {
+        "primary": "Cachettes humides et sombres",
+        "secondary": ["Sous les pots", "Écorces", "Compost"],
+        "preferences": "Endroits frais et humides"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Généralement bénéfique - mange des ravageurs",
+        "onAnimals": "Proie pour oiseaux et araignées",
+        "onPlants": "Peut grignoter jeunes pousses",
+        "onEcosystem": "Décomposeur et prédateur mineur"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Pièges avec huile",
+          "Élimination des cachettes",
+          "Terre de diatomée"
+        ],
+        "prevention": "Réduire l'humidité, nettoyer les débris",
+        "biologicalControl": "Prédateurs naturels suffisants"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Très faible",
+        "precautions": "Éviter de manipuler à mains nues",
+        "firstAid": "Pincement bénin - nettoyer si irritation",
+        "warnings": "Mythe du perce-oreille - ne perce pas les oreilles"
+      }
+    },
+    {
+      "id": "aphis_fabae",
+      "name": "Puceron noir de la fève",
+      "scientificName": "Aphis fabae",
+      "family": "Aphididae",
+      "genus": "Aphis",
+      "description": "Le puceron noir de la fève est un hémiptère ravageur qui forme des colonies denses sur les légumineuses et autres plantes.",
+      "confidence": 0.89,
+      "characteristics": [
+        "Corps noir brillant",
+        "Taille 2-3 mm",
+        "Antennes longues",
+        "Cornicules visibles"
+      ],
+      "habitat": "Cultures de légumineuses, jardins",
+      "diet": "Sève de plantes (phloème)",
+      "size": "2-3 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Nymphe de 1-2 mm",
+        "adult": "2-3 mm",
+        "wingspan": "4-5 mm (formes ailées)"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie", "Afrique", "Amérique"],
+        "countries": ["Cosmopolite"],
+        "climateZones": ["Tous climats tempérés"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "Plusieurs générations par an, hibernation œufs"
+      },
+      "habitatDetails": {
+        "primary": "Fèves, haricots, betteraves",
+        "secondary": ["Épinards", "Chénopodes", "Rumex"],
+        "preferences": "Jeunes pousses tendres"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Nuisible - dégâts aux cultures",
+        "onAnimals": "Proie pour coccinelles et autres prédateurs",
+        "onPlants": "Affaiblissement, transmission de virus",
+        "onEcosystem": "Base de chaînes alimentaires"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Auxiliaires (coccinelles, chrysopes)",
+          "Savon noir",
+          "Jet d'eau",
+          "Insecticides si nécessaire"
+        ],
+        "prevention": "Éviter l'excès d'azote, favoriser la biodiversité",
+        "biologicalControl": "Prédateurs et parasitoïdes naturels"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune pour l'humain",
+        "firstAid": "Non applicable",
+        "warnings": "Surveiller les cultures sensibles"
+      }
+    },
+    {
+      "id": "thrips_tabaci",
+      "name": "Thrips de l'oignon",
+      "scientificName": "Thrips tabaci",
+      "family": "Thripidae",
+      "genus": "Thrips",
+      "description": "Le thrips de l'oignon est un petit thysanoptère ravageur qui cause des dégâts par piqûres-succion sur de nombreuses cultures.",
+      "confidence": 0.86,
+      "characteristics": [
+        "Corps très petit 1-2 mm",
+        "Couleur jaune-brun",
+        "Ailes frangées",
+        "Antennes courtes"
+      ],
+      "habitat": "Cultures légumières, serres, jardins",
+      "diet": "Sève cellulaire des plantes",
+      "size": "1-2 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "0.5-1 mm",
+        "adult": "1-2 mm",
+        "wingspan": "2-3 mm"
+      },
+      "distribution": {
+        "regions": ["Mondial"],
+        "countries": ["Cosmopolite"],
+        "climateZones": ["Tous climats"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": true,
+        "details": "Actif toute l'année en serre, 6-8 générations/an"
+      },
+      "habitatDetails": {
+        "primary": "Oignons, poireaux, concombres",
+        "secondary": ["Tomates", "Haricots", "Fleurs"],
+        "preferences": "Conditions chaudes et sèches"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Nuisible - dégâts économiques importants",
+        "onAnimals": "Proie pour acariens prédateurs",
+        "onPlants": "Décoloration, déformation, transmission de virus",
+        "onEcosystem": "Ravageur agricole majeur"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Pièges chromatiques bleus",
+          "Acariens prédateurs",
+          "Insecticides systémiques"
+        ],
+        "prevention": "Éliminer les mauvaises herbes, rotation",
+        "biologicalControl": "Amblyseius, Orius, Chrysoperla"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune pour l'humain",
+        "firstAid": "Non applicable",
+        "warnings": "Résistance aux insecticides fréquente"
+      }
+    },
+    {
+      "id": "leptinotarsa_decemlineata",
+      "name": "Doryphore de la pomme de terre",
+      "scientificName": "Leptinotarsa decemlineata",
+      "family": "Chrysomelidae",
+      "genus": "Leptinotarsa",
+      "description": "Le doryphore est un coléoptère ravageur majeur des solanacées, particulièrement redoutable sur les cultures de pommes de terre.",
+      "confidence": 0.95,
+      "characteristics": [
+        "Élytres jaunes à 10 bandes noires",
+        "Corps ovale bombé",
+        "Taille 8-12 mm",
+        "Antennes courtes"
+      ],
+      "habitat": "Cultures de pommes de terre, jardins",
+      "diet": "Feuilles de solanacées",
+      "size": "8-12 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Larve rouge-orange 8-15 mm",
+        "adult": "8-12 mm",
+        "wingspan": "Non applicable"
+      },
+      "distribution": {
+        "regions": ["Amérique du Nord", "Europe", "Asie"],
+        "countries": ["États-Unis", "Canada", "France", "Allemagne"],
+        "climateZones": ["Tempéré", "Continental"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": false,
+        "winter": false,
+        "details": "1-2 générations par an, hibernation adulte"
+      },
+      "habitatDetails": {
+        "primary": "Champs de pommes de terre",
+        "secondary": ["Jardins potagers", "Tomates", "Aubergines"],
+        "preferences": "Solanacées cultivées"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Très nuisible - pertes économiques majeures",
+        "onAnimals": "Proie pour oiseaux et prédateurs",
+        "onPlants": "Défoliation complète possible",
+        "onEcosystem": "Ravageur agricole introduit"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Ramassage manuel",
+          "Bacillus thuringiensis",
+          "Insecticides spécifiques",
+          "Rotation des cultures"
+        ],
+        "prevention": "Rotation, variétés résistantes, surveillance",
+        "biologicalControl": "Prédateurs naturels limités"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune pour l'humain",
+        "firstAid": "Non applicable",
+        "warnings": "Résistance aux insecticides courante"
+      }
+    },
+    {
+      "id": "liposcelis_bostrychophila",
+      "name": "Psoque des livres",
+      "scientificName": "Liposcelis bostrychophila",
+      "family": "Liposcelididae",
+      "genus": "Liposcelis",
+      "description": "Le psoque des livres est un petit psocoptère qui se nourrit de moisissures et peut infester les denrées stockées et les livres.",
+      "confidence": 0.82,
+      "characteristics": [
+        "Corps très petit 1-2 mm",
+        "Couleur brun clair",
+        "Aptère (sans ailes)",
+        "Antennes longues"
+      ],
+      "habitat": "Maisons, bibliothèques, entrepôts",
+      "diet": "Moisissures, amidon, colle",
+      "size": "1-2 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "0.5-1 mm",
+        "adult": "1-2 mm",
+        "wingspan": "Non applicable (aptère)"
+      },
+      "distribution": {
+        "regions": ["Mondial"],
+        "countries": ["Cosmopolite"],
+        "climateZones": ["Tous climats (intérieur chauffé)"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": true,
+        "details": "Actif toute l'année en intérieur"
+      },
+      "habitatDetails": {
+        "primary": "Livres, papiers, denrées stockées",
+        "secondary": ["Greniers", "Caves", "Placards"],
+        "preferences": "Environnements humides et chauds"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Nuisible mineur - dégâts aux livres et denrées",
+        "onAnimals": "Aucun impact significatif",
+        "onPlants": "Aucun impact direct",
+        "onEcosystem": "Décomposeur de matières organiques"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Réduction de l'humidité",
+          "Nettoyage régulier",
+          "Terre de diatomée",
+          "Congélation des objets infestés"
+        ],
+        "prevention": "Contrôle de l'humidité (<50%), aération",
+        "biologicalControl": "Prédateurs naturels limités"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Indicateur d'humidité excessive"
+      }
+    },
+    {
+      "id": "mantis_religiosa",
+      "name": "Mante religieuse",
+      "scientificName": "Mantis religiosa",
+      "family": "Mantidae",
+      "genus": "Mantis",
+      "description": "La mante religieuse est un prédateur redoutable reconnaissable à ses pattes antérieures ravisseuses et sa posture caractéristique.",
+      "confidence": 0.93,
+      "characteristics": [
+        "Pattes antérieures ravisseuses",
+        "Tête triangulaire mobile",
+        "Corps allongé vert ou brun",
+        "Yeux composés proéminents"
+      ],
+      "habitat": "Jardins, prairies, friches, arbustes",
+      "diet": "Insectes vivants (prédateur)",
+      "size": "40-75 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Nymphe de 5-40 mm",
+        "adult": "40-75 mm",
+        "wingspan": "65-85 mm"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie", "Afrique", "Amérique"],
+        "countries": ["France", "Espagne", "Italie", "Grèce"],
+        "climateZones": ["Tempéré", "Méditerranéen", "Subtropical"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "Actif de mai à octobre, œufs hivernent"
+      },
+      "habitatDetails": {
+        "primary": "Végétation dense et buissonnante",
+        "secondary": ["Jardins", "Haies", "Lisières"],
+        "preferences": "Zones ensoleillées avec proies abondantes"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Bénéfique - prédateur de ravageurs",
+        "onAnimals": "Prédateur généraliste d'insectes",
+        "onPlants": "Aucun impact direct",
+        "onEcosystem": "Régulateur naturel des populations d'insectes"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Aucun - espèce bénéfique"],
+        "prevention": "Favoriser sa présence avec végétation diverse",
+        "biologicalControl": "Auxiliaire naturel précieux"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Très faible",
+        "precautions": "Éviter de manipuler (pincement possible)",
+        "firstAid": "Pincement bénin - nettoyer si nécessaire",
+        "warnings": "Espèce protégée dans certaines régions"
+      }
+    },
+    {
+      "id": "carausius_morosus",
+      "name": "Phasme bâton",
+      "scientificName": "Carausius morosus",
+      "family": "Phasmatidae",
+      "genus": "Carausius",
+      "description": "Le phasme bâton est un insecte maître du camouflage, ressemblant parfaitement à une brindille ou une tige végétale.",
+      "confidence": 0.88,
+      "characteristics": [
+        "Corps très allongé et fin",
+        "Couleur brun-vert",
+        "Pattes longues et fines",
+        "Mimétisme parfait avec végétaux"
+      ],
+      "habitat": "Arbustes, haies, jardins",
+      "diet": "Feuilles (ronces, lierre, rosiers)",
+      "size": "70-100 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Nymphe de 10-70 mm",
+        "adult": "70-100 mm",
+        "wingspan": "Aptère (sans ailes)"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie"],
+        "countries": ["France", "Italie", "Grèce", "Inde"],
+        "climateZones": ["Tempéré", "Méditerranéen", "Subtropical"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "Actif de mai à novembre, œufs hivernent"
+      },
+      "habitatDetails": {
+        "primary": "Ronciers et végétation dense",
+        "secondary": ["Jardins", "Haies", "Lisières"],
+        "preferences": "Végétation variée pour camouflage"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Impact négligeable - défoliation mineure",
+        "onAnimals": "Proie pour oiseaux et araignées",
+        "onPlants": "Défoliation légère sur plantes hôtes",
+        "onEcosystem": "Maillon discret de la chaîne alimentaire"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Ramassage manuel si nécessaire"],
+        "prevention": "Généralement aucune action requise",
+        "biologicalControl": "Prédateurs naturels suffisants"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Espèce inoffensive et fascinante"
+      }
+    },
+    {
+      "id": "notonecta_glauca",
+      "name": "Notonecte glauque",
+      "scientificName": "Notonecta glauca",
+      "family": "Notonectidae",
+      "genus": "Notonecta",
+      "description": "La notonecte est un hémiptère aquatique qui nage sur le dos et chasse activement d'autres insectes aquatiques.",
+      "confidence": 0.85,
+      "characteristics": [
+        "Nage sur le dos",
+        "Pattes postérieures natatoires",
+        "Corps fusiforme 12-16 mm",
+        "Rostre piqueur"
+      ],
+      "habitat": "Mares, étangs, bassins, eaux stagnantes",
+      "diet": "Insectes aquatiques, têtards, petits poissons",
+      "size": "12-16 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Nymphe aquatique 3-12 mm",
+        "adult": "12-16 mm",
+        "wingspan": "15-18 mm"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie occidentale"],
+        "countries": ["France", "Allemagne", "Royaume-Uni", "Scandinavie"],
+        "climateZones": ["Tempéré", "Continental"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "Actif d'avril à octobre, hibernation adulte"
+      },
+      "habitatDetails": {
+        "primary": "Eaux stagnantes riches en proies",
+        "secondary": ["Bassins de jardin", "Mares temporaires"],
+        "preferences": "Eaux claires avec végétation aquatique"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Bénéfique - contrôle des larves de moustiques",
+        "onAnimals": "Prédateur d'insectes aquatiques nuisibles",
+        "onPlants": "Aucun impact direct",
+        "onEcosystem": "Prédateur important des milieux aquatiques"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Aucun - espèce bénéfique"],
+        "prevention": "Préserver les milieux aquatiques",
+        "biologicalControl": "Auxiliaire naturel des bassins"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Très faible",
+        "precautions": "Éviter de manipuler (piqûre possible)",
+        "firstAid": "Piqûre douloureuse mais bénigne",
+        "warnings": "Indicateur de bonne qualité de l'eau"
+      }
+    },
+    {
+      "id": "reticulitermes_flavipes",
+      "name": "Termite souterrain",
+      "scientificName": "Reticulitermes flavipes",
+      "family": "Rhinotermitidae",
+      "genus": "Reticulitermes",
+      "description": "Le termite souterrain est un isoptère social qui peut causer des dégâts structurels importants en s'attaquant au bois des constructions.",
+      "confidence": 0.90,
+      "characteristics": [
+        "Corps blanc-crème (ouvrier)",
+        "Tête brune (soldat)",
+        "Antennes droites",
+        "Taille 3-6 mm"
+      ],
+      "habitat": "Sol, bois humide, structures en bois",
+      "diet": "Cellulose (bois, papier, carton)",
+      "size": "3-6 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Nymphe de 2-5 mm",
+        "adult": "3-6 mm (ouvrier), 15-20 mm (reproducteur ailé)",
+        "wingspan": "20-25 mm (reproducteurs)"
+      },
+      "distribution": {
+        "regions": ["Amérique du Nord", "Europe (introduit)"],
+        "countries": ["États-Unis", "Canada", "France", "Italie"],
+        "climateZones": ["Tempéré", "Subtropical"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": true,
+        "details": "Actif toute l'année, essaimage au printemps"
+      },
+      "habitatDetails": {
+        "primary": "Colonies souterraines",
+        "secondary": ["Bois humide", "Charpentes", "Caves"],
+        "preferences": "Bois en contact avec le sol ou humide"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Très nuisible - dégâts structurels majeurs",
+        "onAnimals": "Proie pour fourmis et autres prédateurs",
+        "onPlants": "Peut s'attaquer aux racines",
+        "onEcosystem": "Décomposeur important en milieu naturel"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Barrières chimiques",
+          "Appâts empoisonnés",
+          "Traitement du bois",
+          "Élimination de l'humidité"
+        ],
+        "prevention": "Éviter contact bois-sol, ventilation, drainage",
+        "biologicalControl": "Champignons entomopathogènes"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun (santé) / Très élevé (structure)",
+        "precautions": "Inspection régulière des structures en bois",
+        "firstAid": "Non applicable",
+        "warnings": "Faire appel à un professionnel rapidement"
+      }
+    },
+    {
+      "id": "blattella_germanica",
+      "name": "Blatte germanique",
+      "scientificName": "Blattella germanica",
+      "family": "Ectobiidae",
+      "genus": "Blattella",
+      "description": "La blatte germanique est un dictyoptère cosmopolite, principal ravageur domestique capable de transmettre diverses maladies.",
+      "confidence": 0.94,
+      "characteristics": [
+        "Corps brun clair",
+        "Deux bandes noires sur le pronotum",
+        "Antennes longues",
+        "Taille 10-15 mm"
+      ],
+      "habitat": "Cuisines, salles de bain, restaurants",
+      "diet": "Omnivore - déchets alimentaires, colle, savon",
+      "size": "10-15 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Nymphe de 2-10 mm",
+        "adult": "10-15 mm",
+        "wingspan": "Ailes présentes mais vol rare"
+      },
+      "distribution": {
+        "regions": ["Mondial"],
+        "countries": ["Cosmopolite"],
+        "climateZones": ["Tous climats (intérieur chauffé)"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": true,
+        "details": "Active toute l'année en intérieur"
+      },
+      "habitatDetails": {
+        "primary": "Cuisines, zones chaudes et humides",
+        "secondary": ["Salles de bain", "Buanderies", "Restaurants"],
+        "preferences": "Chaleur, humidité, sources de nourriture"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Très nuisible - vecteur de maladies, allergies",
+        "onAnimals": "Peut contaminer la nourriture des animaux",
+        "onPlants": "Aucun impact direct",
+        "onEcosystem": "Espèce invasive en milieu urbain"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Gel insecticide",
+          "Pièges collants",
+          "Acide borique",
+          "Nettoyage rigoureux"
+        ],
+        "prevention": "Hygiène stricte, élimination des sources d'eau",
+        "biologicalControl": "Prédateurs naturels limités en intérieur"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Modéré",
+        "precautions": "Éviter le contact, nettoyer après passage",
+        "firstAid": "Laver les mains après contact",
+        "warnings": "Vecteur potentiel de salmonelles et autres pathogènes"
+      }
+    },
+    {
+      "id": "sitophilus_granarius",
+      "name": "Charançon des grains",
+      "scientificName": "Sitophilus granarius",
+      "family": "Curculionidae",
+      "genus": "Sitophilus",
+      "description": "Le charançon des grains est un coléoptère ravageur majeur des céréales stockées, causant des pertes économiques importantes.",
+      "confidence": 0.91,
+      "characteristics": [
+        "Rostre allongé caractéristique",
+        "Corps brun-noir",
+        "Élytres striés",
+        "Taille 3-5 mm"
+      ],
+      "habitat": "Greniers, silos, entrepôts de céréales",
+      "diet": "Grains de céréales (blé, orge, avoine)",
+      "size": "3-5 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Larve apode dans le grain 2-4 mm",
+        "adult": "3-5 mm",
+        "wingspan": "Aptère (sans ailes)"
+      },
+      "distribution": {
+        "regions": ["Mondial"],
+        "countries": ["Cosmopolite"],
+        "climateZones": ["Tous climats (stockage)"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": true,
+        "details": "Actif toute l'année en stockage"
+      },
+      "habitatDetails": {
+        "primary": "Grains stockés de céréales",
+        "secondary": ["Greniers", "Silos", "Moulins"],
+        "preferences": "Grains secs, température modérée"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Très nuisible - pertes alimentaires et économiques",
+        "onAnimals": "Peut contaminer l'alimentation animale",
+        "onPlants": "Aucun impact sur plantes vivantes",
+        "onEcosystem": "Ravageur des denrées stockées"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Fumigation",
+          "Froid (congélation)",
+          "Terre de diatomée",
+          "Phosphine"
+        ],
+        "prevention": "Stockage hermétique, contrôle humidité et température",
+        "biologicalControl": "Parasitoïdes spécialisés"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Éviter consommation de grains infestés",
+        "firstAid": "Non applicable",
+        "warnings": "Indicateur de mauvaises conditions de stockage"
+      }
+    },
+    {
+      "id": "ctenocephalides_felis",
+      "name": "Puce du chat",
+      "scientificName": "Ctenocephalides felis",
+      "family": "Pulicidae",
+      "genus": "Ctenocephalides",
+      "description": "La puce du chat est un siphonaptère parasite hématophage qui infeste principalement les chats mais peut piquer l'homme.",
+      "confidence": 0.89,
+      "characteristics": [
+        "Corps comprimé latéralement",
+        "Couleur brun-rouge",
+        "Pattes postérieures sauteuses",
+        "Taille 1-3 mm"
+      ],
+      "habitat": "Pelage des animaux, tapis, litières",
+      "diet": "Sang de mammifères",
+      "size": "1-3 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Larve vermiforme 2-5 mm",
+        "adult": "1-3 mm",
+        "wingspan": "Aptère (sans ailes)"
+      },
+      "distribution": {
+        "regions": ["Mondial"],
+        "countries": ["Cosmopolite"],
+        "climateZones": ["Tous climats"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": true,
+        "details": "Active toute l'année, pic en été"
+      },
+      "habitatDetails": {
+        "primary": "Pelage des chats et chiens",
+        "secondary": ["Tapis", "Moquettes", "Litières"],
+        "preferences": "Environnements chauds et humides"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Nuisible - piqûres, démangeaisons, allergies",
+        "onAnimals": "Parasite majeur des carnivores domestiques",
+        "onPlants": "Aucun impact",
+        "onEcosystem": "Parasite spécialisé"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Traitements antiparasitaires vétérinaires",
+          "Aspiration régulière",
+          "Lavage à haute température",
+          "Insecticides spécifiques"
+        ],
+        "prevention": "Traitement préventif des animaux, hygiène",
+        "biologicalControl": "Nématodes entomopathogènes"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Faible",
+        "precautions": "Traiter les animaux domestiques",
+        "firstAid": "Piqûres : nettoyer, appliquer antiseptique",
+        "warnings": "Peut transmettre des maladies (rare)"
+      }
+    },
+    {
+      "id": "pediculus_humanus",
+      "name": "Pou de tête",
+      "scientificName": "Pediculus humanus capitis",
+      "family": "Pediculidae",
+      "genus": "Pediculus",
+      "description": "Le pou de tête est un phthiraptère parasite obligatoire de l'homme, particulièrement fréquent chez les enfants d'âge scolaire.",
+      "confidence": 0.92,
+      "characteristics": [
+        "Corps gris-brun",
+        "Pattes avec griffes",
+        "Antennes courtes",
+        "Taille 2-4 mm"
+      ],
+      "habitat": "Cuir chevelu humain exclusivement",
+      "diet": "Sang humain",
+      "size": "2-4 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Nymphe de 1-3 mm",
+        "adult": "2-4 mm",
+        "wingspan": "Aptère (sans ailes)"
+      },
+      "distribution": {
+        "regions": ["Mondial"],
+        "countries": ["Cosmopolite"],
+        "climateZones": ["Tous climats"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": true,
+        "details": "Actif toute l'année, pic en période scolaire"
+      },
+      "habitatDetails": {
+        "primary": "Cheveux humains",
+        "secondary": ["Bonnets", "Brosses", "Oreillers"],
+        "preferences": "Cuir chevelu propre et chaud"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Nuisible - démangeaisons, irritations, stigmatisation",
+        "onAnimals": "Aucun impact (spécifique à l'homme)",
+        "onPlants": "Aucun impact",
+        "onEcosystem": "Parasite spécialisé de l'homme"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Shampooings antiparasitaires",
+          "Peigne fin métallique",
+          "Huiles essentielles",
+          "Traitement de l'environnement"
+        ],
+        "prevention": "Éviter partage d'objets personnels, inspection régulière",
+        "biologicalControl": "Aucun contrôle biologique"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Éviter le partage d'objets personnels",
+        "firstAid": "Traitement spécialisé nécessaire",
+        "warnings": "Résistance aux traitements fréquente"
+      }
+    },
+    {
+      "id": "aedes_aegypti",
+      "name": "Moustique tigre",
+      "scientificName": "Aedes aegypti",
+      "family": "Culicidae",
+      "genus": "Aedes",
+      "description": "Le moustique tigre est un diptère vecteur de maladies tropicales graves comme la dengue, le chikungunya et le virus Zika.",
+      "confidence": 0.95,
+      "characteristics": [
+        "Rayures blanches sur fond noir",
+        "Petite taille 4-7 mm",
+        "Pattes rayées",
+        "Vol silencieux"
+      ],
+      "habitat": "Zones urbaines, récipients d'eau stagnante",
+      "diet": "Nectar (mâle), sang (femelle)",
+      "size": "4-7 mm",
+      "isDangerous": true,
+      "sizeInfo": {
+        "larva": "Larve aquatique 4-10 mm",
+        "adult": "4-7 mm",
+        "wingspan": "8-10 mm"
+      },
+      "distribution": {
+        "regions": ["Zones tropicales et subtropicales", "Europe du Sud"],
+        "countries": ["Afrique", "Asie", "Amérique", "France (Sud)"],
+        "climateZones": ["Tropical", "Subtropical", "Méditerranéen"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "Actif de mai à novembre en zone tempérée"
+      },
+      "habitatDetails": {
+        "primary": "Petites collections d'eau stagnante",
+        "secondary": ["Soucoupes", "Gouttières", "Pneus usagés"],
+        "preferences": "Eaux propres en milieu urbain"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Très dangereux - vecteur de maladies graves",
+        "onAnimals": "Peut piquer d'autres mammifères",
+        "onPlants": "Pollinisateur mineur",
+        "onEcosystem": "Vecteur de pathogènes"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Élimination des gîtes larvaires",
+          "Larvicides biologiques",
+          "Répulsifs corporels",
+          "Moustiquaires"
+        ],
+        "prevention": "Supprimer eaux stagnantes, protection individuelle",
+        "biologicalControl": "Poissons larvivores, Bacillus thuringiensis"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Très élevé",
+        "precautions": "Répulsifs, vêtements longs, moustiquaires",
+        "firstAid": "Surveiller fièvre, maux de tête, éruptions",
+        "warnings": "Consulter médecin si symptômes dans les 15 jours"
+      }
+    },
+    {
+      "id": "cetonia_aurata",
+      "name": "Cétoine dorée",
+      "scientificName": "Cetonia aurata",
+      "family": "Scarabaeidae",
+      "genus": "Cetonia",
+      "description": "La cétoine dorée est un scarabée aux reflets métalliques qui se nourrit de nectar et peut être observée sur les fleurs en été.",
+      "confidence": 0.88,
+      "characteristics": [
+        "Reflets métalliques verts-dorés",
+        "Corps robuste 14-20 mm",
+        "Élytres brillants",
+        "Vol bruyant"
+      ],
+      "habitat": "Jardins, parcs, lisières forestières",
+      "diet": "Nectar, pollen, fruits mûrs",
+      "size": "14-20 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Ver blanc 30-40 mm",
+        "adult": "14-20 mm",
+        "wingspan": "Non applicable"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie occidentale"],
+        "countries": ["France", "Allemagne", "Italie", "Espagne"],
+        "climateZones": ["Tempéré", "Méditerranéen"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": false,
+        "winter": false,
+        "details": "Vol de mai à septembre, pic en été"
+      },
+      "habitatDetails": {
+        "primary": "Fleurs de rosiers, sureaux, aubépines",
+        "secondary": ["Jardins", "Vergers", "Parcs"],
+        "preferences": "Zones fleuries ensoleillées"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Bénéfique - pollinisateur, décomposeur",
+        "onAnimals": "Proie pour oiseaux",
+        "onPlants": "Pollinisateur, peut grignoter pétales",
+        "onEcosystem": "Recyclage matière organique, pollinisation"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Aucun - espèce bénéfique"],
+        "prevention": "Favoriser sa présence avec fleurs variées",
+        "biologicalControl": "Prédateurs naturels suffisants"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Espèce bénéfique à protéger"
+      }
+    },
+    {
+      "id": "melolontha_vulgaris",
+      "name": "Hanneton commun",
+      "scientificName": "Melolontha vulgaris",
+      "family": "Scarabaeidae",
+      "genus": "Melolontha",
+      "description": "Le hanneton commun est un scarabée nocturne dont les larves (vers blancs) peuvent causer des dégâts aux racines des plantes.",
+      "confidence": 0.90,
+      "characteristics": [
+        "Corps brun-rouge robuste",
+        "Antennes en éventail (mâle)",
+        "Taille 20-25 mm",
+        "Vol lourd et bruyant"
+      ],
+      "habitat": "Jardins, parcs, forêts, prairies",
+      "diet": "Feuilles (adulte), racines (larve)",
+      "size": "20-25 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Ver blanc 30-45 mm",
+        "adult": "20-25 mm",
+        "wingspan": "Non applicable"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie occidentale"],
+        "countries": ["France", "Allemagne", "Pologne", "Scandinavie"],
+        "climateZones": ["Tempéré", "Continental"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": false,
+        "autumn": false,
+        "winter": false,
+        "details": "Vol en mai-juin, cycle de 3-4 ans"
+      },
+      "habitatDetails": {
+        "primary": "Feuillus (chênes, bouleaux, saules)",
+        "secondary": ["Jardins", "Vergers", "Parcs"],
+        "preferences": "Sols meubles pour ponte"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Nuisible modéré - dégâts aux pelouses et cultures",
+        "onAnimals": "Proie pour oiseaux, hérissons, taupes",
+        "onPlants": "Défoliation (adulte), dégâts racinaires (larve)",
+        "onEcosystem": "Nourriture pour nombreux prédateurs"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Ramassage manuel nocturne",
+          "Nématodes entomopathogènes",
+          "Pièges lumineux",
+          "Bêchage automnal"
+        ],
+        "prevention": "Favoriser les prédateurs naturels",
+        "biologicalControl": "Oiseaux, hérissons, nématodes"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Cycles d'abondance tous les 3-4 ans"
+      }
+    },
+    {
+      "id": "geotrupes_stercorarius",
+      "name": "Géotrupe du fumier",
+      "scientificName": "Geotrupes stercorarius",
+      "family": "Geotrupidae",
+      "genus": "Geotrupes",
+      "description": "Le géotrupe du fumier est un scarabée coprophage qui joue un rôle écologique important dans le recyclage de la matière organique.",
+      "confidence": 0.85,
+      "characteristics": [
+        "Corps noir brillant",
+        "Élytres striés",
+        "Pattes fouisseuses",
+        "Taille 12-20 mm"
+      ],
+      "habitat": "Prairies, pâturages, bois clairs",
+      "diet": "Excréments de mammifères",
+      "size": "12-20 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Larve souterraine 15-25 mm",
+        "adult": "12-20 mm",
+        "wingspan": "Non applicable"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie occidentale"],
+        "countries": ["France", "Allemagne", "Royaume-Uni", "Scandinavie"],
+        "climateZones": ["Tempéré", "Continental"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "Actif d'avril à octobre"
+      },
+      "habitatDetails": {
+        "primary": "Bouses de vaches, crottins",
+        "secondary": ["Pâturages", "Prairies", "Lisières"],
+        "preferences": "Excréments frais de mammifères"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Très bénéfique - recyclage, aération du sol",
+        "onAnimals": "Nettoie les pâturages",
+        "onPlants": "Fertilisation naturelle du sol",
+        "onEcosystem": "Décomposeur essentiel"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Aucun - espèce très bénéfique"],
+        "prevention": "Préserver les pâturages extensifs",
+        "biologicalControl": "Espèce auxiliaire précieuse"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Espèce en déclin, à protéger"
+      }
+    },
+    {
+      "id": "tettigonia_viridissima",
+      "name": "Grande sauterelle verte",
+      "scientificName": "Tettigonia viridissima",
+      "family": "Tettigoniidae",
+      "genus": "Tettigonia",
+      "description": "La grande sauterelle verte est un orthoptère prédateur reconnaissable à sa grande taille et sa couleur verte uniforme.",
+      "confidence": 0.87,
+      "characteristics": [
+        "Corps entièrement vert",
+        "Longues antennes filiformes",
+        "Oviscapte en sabre (femelle)",
+        "Taille 28-42 mm"
+      ],
+      "habitat": "Prairies, jardins, lisières, friches",
+      "diet": "Omnivore - insectes, végétaux",
+      "size": "28-42 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Nymphe de 5-35 mm",
+        "adult": "28-42 mm",
+        "wingspan": "45-55 mm"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie occidentale"],
+        "countries": ["France", "Allemagne", "Italie", "Espagne"],
+        "climateZones": ["Tempéré", "Méditerranéen"]
+      },
+      "activeSeasons": {
+        "spring": false,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "Adulte de juillet à octobre, chant nocturne"
+      },
+      "habitatDetails": {
+        "primary": "Végétation haute et dense",
+        "secondary": ["Jardins", "Haies", "Friches"],
+        "preferences": "Zones avec proies abondantes"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Bénéfique - prédateur de ravageurs",
+        "onAnimals": "Prédateur d'insectes nuisibles",
+        "onPlants": "Impact négligeable",
+        "onEcosystem": "Régulateur naturel des populations d'insectes"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Aucun - espèce bénéfique"],
+        "prevention": "Favoriser avec végétation diverse",
+        "biologicalControl": "Auxiliaire naturel précieux"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Espèce bénéfique à préserver"
+      }
+    },
+    {
+      "id": "locusta_migratoria",
+      "name": "Criquet migrateur",
+      "scientificName": "Locusta migratoria",
+      "family": "Acrididae",
+      "genus": "Locusta",
+      "description": "Le criquet migrateur est un orthoptère capable de former des essaims dévastateurs lors de pullulations exceptionnelles.",
+      "confidence": 0.91,
+      "characteristics": [
+        "Corps brun-vert variable",
+        "Antennes courtes",
+        "Pattes postérieures sauteuses",
+        "Taille 35-55 mm"
+      ],
+      "habitat": "Prairies humides, marais, zones cultivées",
+      "diet": "Graminées et autres végétaux",
+      "size": "35-55 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Nymphe de 8-45 mm",
+        "adult": "35-55 mm",
+        "wingspan": "65-85 mm"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie", "Afrique", "Australie"],
+        "countries": ["France", "Espagne", "Afrique du Nord", "Asie centrale"],
+        "climateZones": ["Tempéré", "Méditerranéen", "Aride"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "2 générations par an, migrations possibles"
+      },
+      "habitatDetails": {
+        "primary": "Zones humides avec graminées",
+        "secondary": ["Cultures", "Prairies", "Marais"],
+        "preferences": "Végétation dense et variée"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Potentiellement très nuisible en essaims",
+        "onAnimals": "Proie pour oiseaux et reptiles",
+        "onPlants": "Défoliation massive possible",
+        "onEcosystem": "Herbivore majeur, nourriture pour prédateurs"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Surveillance des populations",
+          "Lutte préventive",
+          "Insecticides en cas d'essaim"
+        ],
+        "prevention": "Gestion des habitats de reproduction",
+        "biologicalControl": "Prédateurs naturels, champignons"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun (individuel) / Élevé (essaims)",
+        "precautions": "Surveillance des populations",
+        "firstAid": "Non applicable",
+        "warnings": "Signaler les rassemblements importants"
+      }
+    },
+    {
+      "id": "nezara_viridula",
+      "name": "Punaise verte",
+      "scientificName": "Nezara viridula",
+      "family": "Pentatomidae",
+      "genus": "Nezara",
+      "description": "La punaise verte est un hémiptère polyphage qui peut causer des dégâts aux cultures légumières et fruitières.",
+      "confidence": 0.86,
+      "characteristics": [
+        "Corps vert brillant",
+        "Forme pentagonale",
+        "Antennes à 5 segments",
+        "Taille 12-16 mm"
+      ],
+      "habitat": "Jardins, cultures, friches, parcs",
+      "diet": "Sève de nombreuses plantes",
+      "size": "12-16 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Nymphe de 2-12 mm",
+        "adult": "12-16 mm",
+        "wingspan": "Ailes membraneuses"
+      },
+      "distribution": {
+        "regions": ["Cosmopolite"],
+        "countries": ["Mondial sauf régions froides"],
+        "climateZones": ["Tempéré", "Méditerranéen", "Tropical"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "2-5 générations par an selon le climat"
+      },
+      "habitatDetails": {
+        "primary": "Cultures légumières et fruitières",
+        "secondary": ["Jardins", "Parcs", "Friches"],
+        "preferences": "Plantes à fruits ou graines"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Nuisible modéré - dégâts aux cultures",
+        "onAnimals": "Proie pour oiseaux et araignées",
+        "onPlants": "Piqûres-succion, déformation des fruits",
+        "onEcosystem": "Herbivore généraliste"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Ramassage manuel",
+          "Pièges phéromonaux",
+          "Insecticides si nécessaire",
+          "Filets de protection"
+        ],
+        "prevention": "Élimination des mauvaises herbes hôtes",
+        "biologicalControl": "Parasitoïdes, prédateurs naturels"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Éviter de manipuler (odeur désagréable)",
+        "firstAid": "Laver les mains après contact",
+        "warnings": "Peut dégager une odeur nauséabonde"
+      }
+    },
+    {
+      "id": "cicadella_viridis",
+      "name": "Cicadelle verte",
+      "scientificName": "Cicadella viridis",
+      "family": "Cicadellidae",
+      "genus": "Cicadella",
+      "description": "La cicadelle verte est un petit hémiptère sauteur qui se nourrit de sève et peut transmettre des maladies virales aux plantes.",
+      "confidence": 0.83,
+      "characteristics": [
+        "Corps vert brillant",
+        "Pattes postérieures sauteuses",
+        "Ailes en toit",
+        "Taille 6-9 mm"
+      ],
+      "habitat": "Prairies, jardins, cultures, arbres",
+      "diet": "Sève de graminées et autres plantes",
+      "size": "6-9 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Nymphe de 1-6 mm",
+        "adult": "6-9 mm",
+        "wingspan": "12-15 mm"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie occidentale"],
+        "countries": ["France", "Allemagne", "Italie", "Espagne"],
+        "climateZones": ["Tempéré", "Méditerranéen"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "2-3 générations par an"
+      },
+      "habitatDetails": {
+        "primary": "Graminées et herbacées",
+        "secondary": ["Pelouses", "Prairies", "Cultures"],
+        "preferences": "Végétation dense et humide"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Nuisible mineur - jaunissement des pelouses",
+        "onAnimals": "Proie pour araignées et oiseaux",
+        "onPlants": "Affaiblissement, transmission de virus",
+        "onEcosystem": "Herbivore spécialisé"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Tonte régulière",
+          "Arrosage modéré",
+          "Insecticides si nécessaire"
+        ],
+        "prevention": "Pelouses résistantes, gestion de l'humidité",
+        "biologicalControl": "Prédateurs naturels nombreux"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Surveillance des cultures sensibles"
+      }
+    },
+    {
+      "id": "trialeurodes_vaporariorum",
+      "name": "Aleurode des serres",
+      "scientificName": "Trialeurodes vaporariorum",
+      "family": "Aleyrodidae",
+      "genus": "Trialeurodes",
+      "description": "L'aleurode des serres est un petit hémiptère ravageur majeur des cultures sous abri, particulièrement nuisible aux tomates.",
+      "confidence": 0.89,
+      "characteristics": [
+        "Ailes blanches poudreuses",
+        "Corps jaune pâle",
+        "Taille 1-2 mm",
+        "Vol en nuage blanc"
+      ],
+      "habitat": "Serres, jardins d'hiver, cultures protégées",
+      "diet": "Sève de nombreuses plantes",
+      "size": "1-2 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Écaille fixe 0.3-1 mm",
+        "adult": "1-2 mm",
+        "wingspan": "2-3 mm"
+      },
+      "distribution": {
+        "regions": ["Mondial"],
+        "countries": ["Cosmopolite"],
+        "climateZones": ["Tous climats (serres chauffées)"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": true,
+        "details": "Actif toute l'année en serre"
+      },
+      "habitatDetails": {
+        "primary": "Tomates, concombres, aubergines",
+        "secondary": ["Plantes ornementales", "Géraniums"],
+        "preferences": "Conditions chaudes et humides"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Très nuisible - pertes économiques importantes",
+        "onAnimals": "Proie pour auxiliaires spécialisés",
+        "onPlants": "Affaiblissement, fumagine, transmission de virus",
+        "onEcosystem": "Ravageur des cultures protégées"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Pièges chromatiques jaunes",
+          "Auxiliaires (Encarsia, Eretmocerus)",
+          "Huiles blanches",
+          "Insecticides spécifiques"
+        ],
+        "prevention": "Quarantaine des nouvelles plantes, hygiène",
+        "biologicalControl": "Parasitoïdes spécialisés très efficaces"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune pour l'humain",
+        "firstAid": "Non applicable",
+        "warnings": "Résistance aux insecticides fréquente"
+      }
+    },
+    {
+      "id": "planococcus_citri",
+      "name": "Cochenille farineuse",
+      "scientificName": "Planococcus citri",
+      "family": "Pseudococcidae",
+      "genus": "Planococcus",
+      "description": "La cochenille farineuse est un hémiptère ravageur des plantes ornementales et fruitières, reconnaissable à son aspect cotonneux.",
+      "confidence": 0.87,
+      "characteristics": [
+        "Corps recouvert de cire blanche",
+        "Aspect cotonneux",
+        "Filaments cireux",
+        "Taille 3-5 mm"
+      ],
+      "habitat": "Plantes d'intérieur, serres, vergers",
+      "diet": "Sève de nombreuses plantes",
+      "size": "3-5 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Nymphe mobile 1-3 mm",
+        "adult": "3-5 mm (femelle), 1-2 mm (mâle ailé)",
+        "wingspan": "2-3 mm (mâle)"
+      },
+      "distribution": {
+        "regions": ["Mondial"],
+        "countries": ["Cosmopolite"],
+        "climateZones": ["Tous climats (intérieur/serre)"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": true,
+        "details": "Actif toute l'année en intérieur"
+      },
+      "habitatDetails": {
+        "primary": "Agrumes, plantes grasses, orchidées",
+        "secondary": ["Ficus", "Hibiscus", "Plantes tropicales"],
+        "preferences": "Zones abritées de la plante"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Nuisible - dégâts aux plantes ornementales",
+        "onAnimals": "Proie pour coccinelles spécialisées",
+        "onPlants": "Affaiblissement, fumagine, déformation",
+        "onEcosystem": "Ravageur des cultures tropicales"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Alcool à 70° sur coton",
+          "Savon noir",
+          "Huiles blanches",
+          "Auxiliaires (Cryptolaemus)"
+        ],
+        "prevention": "Quarantaine, inspection régulière",
+        "biologicalControl": "Coccinelles spécialisées, parasitoïdes"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Propagation rapide, traitement précoce essentiel"
+      }
+    },
+    {
+      "id": "tenthredo_scrophulariae",
+      "name": "Tenthrède de la scrofulaire",
+      "scientificName": "Tenthredo scrophulariae",
+      "family": "Tenthredinidae",
+      "genus": "Tenthredo",
+      "description": "La tenthrède de la scrofulaire est un hyménoptère dont la larve ressemble à une chenille et se nourrit de feuilles de scrofulaires.",
+      "confidence": 0.84,
+      "characteristics": [
+        "Corps noir et jaune",
+        "Antennes simples",
+        "Abdomen sans étranglement",
+        "Taille 12-15 mm"
+      ],
+      "habitat": "Jardins, lisières, zones humides",
+      "diet": "Nectar (adulte), feuilles de scrofulaires (larve)",
+      "size": "12-15 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Fausse chenille 15-20 mm",
+        "adult": "12-15 mm",
+        "wingspan": "20-25 mm"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie occidentale"],
+        "countries": ["France", "Allemagne", "Royaume-Uni", "Scandinavie"],
+        "climateZones": ["Tempéré", "Continental"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": false,
+        "winter": false,
+        "details": "Vol de mai à août"
+      },
+      "habitatDetails": {
+        "primary": "Scrofulaires et autres scrofulariacées",
+        "secondary": ["Jardins", "Bords de cours d'eau"],
+        "preferences": "Zones humides avec plantes hôtes"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Impact négligeable",
+        "onAnimals": "Proie pour oiseaux et araignées",
+        "onPlants": "Défoliation mineure des scrofulaires",
+        "onEcosystem": "Pollinisateur mineur, herbivore spécialisé"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Ramassage manuel si nécessaire"],
+        "prevention": "Généralement aucune action requise",
+        "biologicalControl": "Prédateurs naturels suffisants"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Espèce inoffensive"
+      }
+    },
+    {
+      "id": "ichneumon_suspiciosus",
+      "name": "Ichneumon",
+      "scientificName": "Ichneumon suspiciosus",
+      "family": "Ichneumonidae",
+      "genus": "Ichneumon",
+      "description": "L'ichneumon est un hyménoptère parasitoïde bénéfique qui pond ses œufs dans d'autres insectes, contribuant au contrôle biologique.",
+      "confidence": 0.81,
+      "characteristics": [
+        "Corps élancé noir et jaune",
+        "Antennes longues",
+        "Ovipositeur visible (femelle)",
+        "Taille 15-20 mm"
+      ],
+      "habitat": "Jardins, forêts, prairies, cultures",
+      "diet": "Nectar (adulte), parasitoïde (larve)",
+      "size": "15-20 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Parasite interne variable",
+        "adult": "15-20 mm",
+        "wingspan": "25-30 mm"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie", "Amérique du Nord"],
+        "countries": ["France", "Allemagne", "Canada", "États-Unis"],
+        "climateZones": ["Tempéré", "Continental"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "Actif de mai à octobre"
+      },
+      "habitatDetails": {
+        "primary": "Zones avec insectes hôtes abondants",
+        "secondary": ["Jardins", "Vergers", "Cultures"],
+        "preferences": "Diversité d'insectes pour parasitisme"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Très bénéfique - lutte biologique naturelle",
+        "onAnimals": "Parasitoïde d'insectes ravageurs",
+        "onPlants": "Protection indirecte contre ravageurs",
+        "onEcosystem": "Régulateur naturel des populations d'insectes"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Aucun - auxiliaire précieux"],
+        "prevention": "Favoriser avec diversité florale",
+        "biologicalControl": "Agent de lutte biologique naturel"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Espèce très bénéfique à protéger"
+      }
+    },
+    {
+      "id": "aphidius_colemani",
+      "name": "Braconide des pucerons",
+      "scientificName": "Aphidius colemani",
+      "family": "Braconidae",
+      "genus": "Aphidius",
+      "description": "Le braconide des pucerons est un petit hyménoptère parasitoïde spécialisé dans le contrôle biologique des pucerons.",
+      "confidence": 0.86,
+      "characteristics": [
+        "Corps noir brillant",
+        "Très petite taille 2-3 mm",
+        "Antennes longues",
+        "Vol rapide et nerveux"
+      ],
+      "habitat": "Partout où il y a des pucerons",
+      "diet": "Nectar (adulte), parasitoïde de pucerons (larve)",
+      "size": "2-3 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Parasite interne du puceron",
+        "adult": "2-3 mm",
+        "wingspan": "4-5 mm"
+      },
+      "distribution": {
+        "regions": ["Mondial"],
+        "countries": ["Cosmopolite"],
+        "climateZones": ["Tous climats tempérés"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "Actif tant qu'il y a des pucerons"
+      },
+      "habitatDetails": {
+        "primary": "Colonies de pucerons",
+        "secondary": ["Jardins", "Cultures", "Serres"],
+        "preferences": "Zones avec forte densité de pucerons"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Extrêmement bénéfique - contrôle des pucerons",
+        "onAnimals": "Parasitoïde spécialisé des pucerons",
+        "onPlants": "Protection contre les dégâts de pucerons",
+        "onEcosystem": "Régulateur clé des populations de pucerons"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Aucun - auxiliaire essentiel"],
+        "prevention": "Éviter pesticides, favoriser biodiversité",
+        "biologicalControl": "Agent de lutte biologique commercial"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Espèce cruciale pour l'équilibre écologique"
+      }
+    },
+    {
+      "id": "ephemera_danica",
+      "name": "Éphémère commune",
+      "scientificName": "Ephemera danica",
+      "family": "Ephemeridae",
+      "genus": "Ephemera",
+      "description": "L'éphémère commune est un insecte aquatique dont la larve vit plusieurs années dans l'eau avant une vie adulte très brève.",
+      "confidence": 0.82,
+      "characteristics": [
+        "Ailes transparentes dressées",
+        "Deux longs cerques",
+        "Corps délicat brun-jaune",
+        "Taille 15-20 mm"
+      ],
+      "habitat": "Rivières, ruisseaux, lacs propres",
+      "diet": "Rien (adulte), détritus organiques (larve)",
+      "size": "15-20 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Larve aquatique 15-25 mm",
+        "adult": "15-20 mm",
+        "wingspan": "30-40 mm"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie occidentale"],
+        "countries": ["France", "Allemagne", "Royaume-Uni", "Scandinavie"],
+        "climateZones": ["Tempéré", "Continental"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": false,
+        "winter": false,
+        "details": "Émergence de mai à août, vie adulte 1-2 jours"
+      },
+      "habitatDetails": {
+        "primary": "Eaux courantes bien oxygénées",
+        "secondary": ["Rivières", "Ruisseaux", "Lacs"],
+        "preferences": "Eaux propres avec substrat graveleux"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Très bénéfique - indicateur de qualité de l'eau",
+        "onAnimals": "Nourriture essentielle pour poissons et oiseaux",
+        "onPlants": "Aucun impact direct",
+        "onEcosystem": "Maillon crucial des écosystèmes aquatiques"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Aucun - espèce protégée"],
+        "prevention": "Protection de la qualité des eaux",
+        "biologicalControl": "Indicateur biologique précieux"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Espèce sensible à la pollution"
+      }
+    },
+    {
+      "id": "perla_bipunctata",
+      "name": "Perle à deux points",
+      "scientificName": "Perla bipunctata",
+      "family": "Perlidae",
+      "genus": "Perla",
+      "description": "La perle à deux points est un plécoptère dont la larve aquatique est un excellent indicateur de la qualité des eaux courantes.",
+      "confidence": 0.80,
+      "characteristics": [
+        "Ailes repliées sur le dos",
+        "Deux cerques courts",
+        "Corps brun-noir",
+        "Taille 20-25 mm"
+      ],
+      "habitat": "Rivières et ruisseaux froids et propres",
+      "diet": "Petits insectes (adulte et larve)",
+      "size": "20-25 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Larve aquatique 15-30 mm",
+        "adult": "20-25 mm",
+        "wingspan": "40-50 mm"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie occidentale"],
+        "countries": ["France", "Allemagne", "Suisse", "Autriche"],
+        "climateZones": ["Tempéré", "Montagnard"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": false,
+        "winter": false,
+        "details": "Émergence de mai à juillet"
+      },
+      "habitatDetails": {
+        "primary": "Eaux courantes froides et oxygénées",
+        "secondary": ["Torrents de montagne", "Rivières à truites"],
+        "preferences": "Eaux très pures, substrat rocheux"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Très bénéfique - bio-indicateur de qualité",
+        "onAnimals": "Prédateur d'insectes aquatiques",
+        "onPlants": "Aucun impact direct",
+        "onEcosystem": "Indicateur d'écosystème aquatique sain"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Aucun - espèce protégée"],
+        "prevention": "Protection des cours d'eau",
+        "biologicalControl": "Espèce indicatrice précieuse"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Disparition = pollution de l'eau"
+      }
+    },
+    {
+      "id": "limnephilus_lunatus",
+      "name": "Phrygane",
+      "scientificName": "Limnephilus lunatus",
+      "family": "Limnephilidae",
+      "genus": "Limnephilus",
+      "description": "La phrygane est un trichoptère dont la larve aquatique construit un fourreau protecteur avec des débris végétaux ou minéraux.",
+      "confidence": 0.78,
+      "characteristics": [
+        "Ailes velues en toit",
+        "Antennes longues et fines",
+        "Corps brun-gris",
+        "Taille 12-18 mm"
+      ],
+      "habitat": "Mares, étangs, rivières lentes",
+      "diet": "Débris organiques (larve), nectar (adulte)",
+      "size": "12-18 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Larve à fourreau 10-20 mm",
+        "adult": "12-18 mm",
+        "wingspan": "25-35 mm"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie", "Amérique du Nord"],
+        "countries": ["France", "Allemagne", "Canada", "États-Unis"],
+        "climateZones": ["Tempéré", "Continental", "Boréal"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "Vol de mai à octobre"
+      },
+      "habitatDetails": {
+        "primary": "Eaux stagnantes ou lentes",
+        "secondary": ["Mares", "Étangs", "Zones humides"],
+        "preferences": "Eaux riches en végétation aquatique"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Bénéfique - indicateur de qualité de l'eau",
+        "onAnimals": "Nourriture pour poissons et oiseaux",
+        "onPlants": "Décomposeur de matière végétale",
+        "onEcosystem": "Recycleur important des milieux aquatiques"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Aucun - espèce bénéfique"],
+        "prevention": "Préserver les zones humides",
+        "biologicalControl": "Indicateur biologique utile"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Espèce sensible aux perturbations"
+      }
+    },
+    {
+      "id": "culex_pipiens",
+      "name": "Moustique commun",
+      "scientificName": "Culex pipiens",
+      "family": "Culicidae",
+      "genus": "Culex",
+      "description": "Le moustique commun est un diptère hématophage cosmopolite, vecteur potentiel de maladies comme le virus du Nil occidental.",
+      "confidence": 0.93,
+      "characteristics": [
+        "Corps brun-gris",
+        "Pattes longues et fines",
+        "Proboscis allongé",
+        "Taille 4-10 mm"
+      ],
+      "habitat": "Eaux stagnantes, zones urbaines",
+      "diet": "Nectar (mâle), sang (femelle)",
+      "size": "4-10 mm",
+      "isDangerous": true,
+      "sizeInfo": {
+        "larva": "Larve aquatique 6-12 mm",
+        "adult": "4-10 mm",
+        "wingspan": "8-12 mm"
+      },
+      "distribution": {
+        "regions": ["Mondial"],
+        "countries": ["Cosmopolite"],
+        "climateZones": ["Tous climats tempérés"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "Actif de mai à octobre, hibernation femelles"
+      },
+      "habitatDetails": {
+        "primary": "Eaux stagnantes urbaines",
+        "secondary": ["Égouts", "Bassins", "Récipients"],
+        "preferences": "Eaux riches en matière organique"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Nuisible - piqûres, vecteur de maladies",
+        "onAnimals": "Parasite de nombreux vertébrés",
+        "onPlants": "Pollinisateur mineur",
+        "onEcosystem": "Vecteur de pathogènes"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Élimination des gîtes larvaires",
+          "Larvicides",
+          "Répulsifs",
+          "Moustiquaires"
+        ],
+        "prevention": "Supprimer eaux stagnantes, protection individuelle",
+        "biologicalControl": "Poissons larvivores, Bacillus thuringiensis"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Modéré",
+        "precautions": "Répulsifs, vêtements couvrants",
+        "firstAid": "Piqûres : nettoyer, appliquer antiseptique",
+        "warnings": "Surveiller fièvre après piqûres multiples"
+      }
+    },
+    {
+      "id": "anthonomus_grandis",
+      "name": "Anthonome du cotonnier",
+      "scientificName": "Anthonomus grandis",
+      "family": "Curculionidae",
+      "genus": "Anthonomus",
+      "description": "L'anthonome du cotonnier est un charançon ravageur majeur des cultures de coton, causant des pertes économiques considérables.",
+      "confidence": 0.88,
+      "characteristics": [
+        "Rostre allongé",
+        "Corps brun-gris",
+        "Élytres ponctués",
+        "Taille 4-6 mm"
+      ],
+      "habitat": "Cultures de coton, zones tropicales",
+      "diet": "Boutons floraux et capsules de coton",
+      "size": "4-6 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Larve dans bouton floral 3-5 mm",
+        "adult": "4-6 mm",
+        "wingspan": "Non applicable"
+      },
+      "distribution": {
+        "regions": ["Amérique", "Afrique", "Asie"],
+        "countries": ["États-Unis", "Mexique", "Brésil", "Inde"],
+        "climateZones": ["Tropical", "Subtropical"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "3-7 générations par an selon le climat"
+      },
+      "habitatDetails": {
+        "primary": "Plantations de coton",
+        "secondary": ["Hibiscus sauvages", "Malvacées"],
+        "preferences": "Boutons floraux en développement"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Très nuisible - pertes économiques majeures",
+        "onAnimals": "Proie pour prédateurs spécialisés",
+        "onPlants": "Destruction des organes reproducteurs",
+        "onEcosystem": "Ravageur agricole majeur"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Phéromones",
+          "Insecticides spécifiques",
+          "Destruction des résidus",
+          "Variétés résistantes"
+        ],
+        "prevention": "Rotation, surveillance, lutte intégrée",
+        "biologicalControl": "Prédateurs et parasitoïdes"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune pour l'humain",
+        "firstAid": "Non applicable",
+        "warnings": "Résistance aux insecticides fréquente"
+      }
+    },
+    {
+      "id": "diabrotica_virgifera",
+      "name": "Chrysomèle du maïs",
+      "scientificName": "Diabrotica virgifera",
+      "family": "Chrysomelidae",
+      "genus": "Diabrotica",
+      "description": "La chrysomèle du maïs est un coléoptère ravageur invasif qui cause des dégâts importants aux cultures de maïs en Europe et Amérique.",
+      "confidence": 0.90,
+      "characteristics": [
+        "Élytres jaunes rayés de noir",
+        "Corps ovale 4-6 mm",
+        "Antennes filiformes",
+        "Pattes jaunes"
+      ],
+      "habitat": "Cultures de maïs, prairies",
+      "diet": "Pollen, soies de maïs (adulte), racines (larve)",
+      "size": "4-6 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Ver des racines 10-18 mm",
+        "adult": "4-6 mm",
+        "wingspan": "Non applicable"
+      },
+      "distribution": {
+        "regions": ["Amérique du Nord", "Europe (invasif)"],
+        "countries": ["États-Unis", "Canada", "France", "Allemagne"],
+        "climateZones": ["Tempéré", "Continental"]
+      },
+      "activeSeasons": {
+        "spring": false,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "1 génération par an, émergence en été"
+      },
+      "habitatDetails": {
+        "primary": "Champs de maïs",
+        "secondary": ["Prairies", "Cultures de cucurbitacées"],
+        "preferences": "Monocultures de maïs"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Très nuisible - pertes de rendement importantes",
+        "onAnimals": "Proie pour oiseaux et prédateurs",
+        "onPlants": "Dégâts racinaires, verse des plants",
+        "onEcosystem": "Espèce invasive problématique"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Rotation des cultures",
+          "Maïs Bt",
+          "Insecticides du sol",
+          "Pièges phéromonaux"
+        ],
+        "prevention": "Rotation obligatoire, surveillance",
+        "biologicalControl": "Nématodes entomopathogènes"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Espèce de quarantaine en Europe"
+      }
+    },
+    {
+      "id": "cydia_pomonella",
+      "name": "Carpocapse des pommes",
+      "scientificName": "Cydia pomonella",
+      "family": "Tortricidae",
+      "genus": "Cydia",
+      "description": "Le carpocapse des pommes est un lépidoptère ravageur majeur des vergers, dont la chenille se développe dans les fruits.",
+      "confidence": 0.91,
+      "characteristics": [
+        "Ailes antérieures grises",
+        "Tache cuivrée à l'apex",
+        "Envergure 15-20 mm",
+        "Vol crépusculaire"
+      ],
+      "habitat": "Vergers de pommiers, poiriers",
+      "diet": "Nectar (adulte), chair des fruits (chenille)",
+      "size": "15-20 mm d'envergure",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Chenille rose 12-20 mm",
+        "adult": "Corps 8-10 mm",
+        "wingspan": "15-20 mm"
+      },
+      "distribution": {
+        "regions": ["Mondial"],
+        "countries": ["Cosmopolite dans les zones fruitières"],
+        "climateZones": ["Tempéré", "Méditerranéen"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "2-3 générations par an selon le climat"
+      },
+      "habitatDetails": {
+        "primary": "Vergers de pommiers et poiriers",
+        "secondary": ["Jardins fruitiers", "Cognassiers"],
+        "preferences": "Fruits en développement"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Très nuisible - pertes économiques importantes",
+        "onAnimals": "Proie pour oiseaux et parasitoïdes",
+        "onPlants": "Dégâts directs aux fruits",
+        "onEcosystem": "Ravageur des écosystèmes fruitiers"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Confusion sexuelle",
+          "Pièges à phéromones",
+          "Insecticides ciblés",
+          "Ensachage des fruits"
+        ],
+        "prevention": "Surveillance, prophylaxie, lutte intégrée",
+        "biologicalControl": "Parasitoïdes, virus de la granulose"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Résistance aux insecticides possible"
+      }
+    },
+    {
+      "id": "ips_typographus",
+      "name": "Typographe de l'épicéa",
+      "scientificName": "Ips typographus",
+      "family": "Curculionidae",
+      "genus": "Ips",
+      "description": "Le typographe de l'épicéa est un scolyte ravageur des forêts de conifères, capable de tuer des arbres entiers lors de pullulations.",
+      "confidence": 0.87,
+      "characteristics": [
+        "Corps cylindrique brun-noir",
+        "Élytres striés",
+        "Déclivité abdominale dentée",
+        "Taille 4-5 mm"
+      ],
+      "habitat": "Forêts d'épicéas, plantations",
+      "diet": "Phloème et cambium d'épicéa",
+      "size": "4-5 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Larve sous-corticale 4-6 mm",
+        "adult": "4-5 mm",
+        "wingspan": "Non applicable"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie"],
+        "countries": ["Allemagne", "Autriche", "Scandinavie", "Russie"],
+        "climateZones": ["Tempéré", "Boréal", "Montagnard"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": false,
+        "winter": false,
+        "details": "1-3 générations par an selon le climat"
+      },
+      "habitatDetails": {
+        "primary": "Épicéas affaiblis ou stressés",
+        "secondary": ["Forêts denses", "Plantations"],
+        "preferences": "Arbres de diamètre >20 cm"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Très nuisible - dégâts forestiers majeurs",
+        "onAnimals": "Proie pour pics et prédateurs",
+        "onPlants": "Mortalité des épicéas",
+        "onEcosystem": "Perturbateur majeur des écosystèmes forestiers"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Pièges à phéromones",
+          "Exploitation sanitaire",
+          "Lutte sylvicole",
+          "Surveillance"
+        ],
+        "prevention": "Gestion forestière adaptée, diversification",
+        "biologicalControl": "Prédateurs naturels, champignons"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Pullulations liées au changement climatique"
+      }
+    },
+    {
+      "id": "spodoptera_frugiperda",
+      "name": "Légionnaire d'automne",
+      "scientificName": "Spodoptera frugiperda",
+      "family": "Noctuidae",
+      "genus": "Spodoptera",
+      "description": "La légionnaire d'automne est un lépidoptère ravageur invasif majeur des cultures de maïs, capable de migrations sur de longues distances.",
+      "confidence": 0.92,
+      "characteristics": [
+        "Ailes antérieures brun-gris",
+        "Motifs en Y inversé",
+        "Envergure 32-40 mm",
+        "Vol nocturne"
+      ],
+      "habitat": "Cultures de graminées, prairies",
+      "diet": "Nectar (adulte), feuilles de graminées (chenille)",
+      "size": "32-40 mm d'envergure",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Chenille 30-50 mm",
+        "adult": "Corps 15-20 mm",
+        "wingspan": "32-40 mm"
+      },
+      "distribution": {
+        "regions": ["Amérique", "Afrique", "Asie", "Europe (invasif)"],
+        "countries": ["États-Unis", "Brésil", "Nigeria", "Inde", "France"],
+        "climateZones": ["Tropical", "Subtropical", "Tempéré"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": true,
+        "details": "Plusieurs générations par an, migrations"
+      },
+      "habitatDetails": {
+        "primary": "Maïs, sorgho, riz",
+        "secondary": ["Blé", "Canne à sucre", "Coton"],
+        "preferences": "Jeunes plants de graminées"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Extrêmement nuisible - ravageur mondial majeur",
+        "onAnimals": "Proie pour oiseaux et prédateurs",
+        "onPlants": "Défoliation massive des cultures",
+        "onEcosystem": "Espèce invasive très problématique"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Pièges à phéromones",
+          "Maïs Bt",
+          "Insecticides spécifiques",
+          "Lutte biologique"
+        ],
+        "prevention": "Surveillance, détection précoce, quarantaine",
+        "biologicalControl": "Parasitoïdes, prédateurs, virus"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Espèce de quarantaine, signalement obligatoire"
+      }
+    },
+    {
+      "id": "tribolium_castaneum",
+      "name": "Tribolium rouge de la farine",
+      "scientificName": "Tribolium castaneum",
+      "family": "Tenebrionidae",
+      "genus": "Tribolium",
+      "description": "Le tribolium rouge est un coléoptère ravageur cosmopolite des denrées stockées, particulièrement nuisible aux farines et céréales.",
+      "confidence": 0.89,
+      "characteristics": [
+        "Corps brun-rouge",
+        "Antennes en massue",
+        "Élytres striés",
+        "Taille 3-4 mm"
+      ],
+      "habitat": "Moulins, boulangeries, entrepôts",
+      "diet": "Farines, céréales, produits transformés",
+      "size": "3-4 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Larve vermiforme 6-7 mm",
+        "adult": "3-4 mm",
+        "wingspan": "Non applicable"
+      },
+      "distribution": {
+        "regions": ["Mondial"],
+        "countries": ["Cosmopolite"],
+        "climateZones": ["Tous climats (stockage)"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": true,
+        "details": "Actif toute l'année en stockage chauffé"
+      },
+      "habitatDetails": {
+        "primary": "Farines, semoules, céréales broyées",
+        "secondary": ["Biscuits", "Pâtes", "Aliments pour animaux"],
+        "preferences": "Produits riches en amidon"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Très nuisible - contamination alimentaire",
+        "onAnimals": "Peut contaminer l'alimentation animale",
+        "onPlants": "Aucun impact sur plantes vivantes",
+        "onEcosystem": "Ravageur des denrées stockées"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Fumigation",
+          "Froid (congélation)",
+          "Terre de diatomée",
+          "Pièges à phéromones"
+        ],
+        "prevention": "Stockage hermétique, contrôle température/humidité",
+        "biologicalControl": "Parasitoïdes spécialisés"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Faible",
+        "precautions": "Éviter consommation de produits infestés",
+        "firstAid": "Non applicable",
+        "warnings": "Allergies possibles aux déjections"
+      }
+    },
+    {
+      "id": "lepisma_saccharina",
+      "name": "Poisson d'argent",
+      "scientificName": "Lepisma saccharina",
+      "family": "Lepismatidae",
+      "genus": "Lepisma",
+      "description": "Le poisson d'argent est un thysanoure primitif qui infeste les habitations et se nourrit de matières riches en amidon.",
+      "confidence": 0.86,
+      "characteristics": [
+        "Corps argenté écailleux",
+        "Forme effilée",
+        "Trois cerques terminaux",
+        "Taille 10-15 mm"
+      ],
+      "habitat": "Maisons, bibliothèques, caves humides",
+      "diet": "Amidon, colle, papier, textiles",
+      "size": "10-15 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Développement direct 2-12 mm",
+        "adult": "10-15 mm",
+        "wingspan": "Aptère (sans ailes)"
+      },
+      "distribution": {
+        "regions": ["Mondial"],
+        "countries": ["Cosmopolite"],
+        "climateZones": ["Tous climats (intérieur)"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": true,
+        "details": "Actif toute l'année en intérieur"
+      },
+      "habitatDetails": {
+        "primary": "Salles de bain, cuisines, caves",
+        "secondary": ["Bibliothèques", "Greniers", "Placards"],
+        "preferences": "Endroits humides et sombres"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Nuisible mineur - dégâts aux livres et textiles",
+        "onAnimals": "Aucun impact significatif",
+        "onPlants": "Aucun impact",
+        "onEcosystem": "Décomposeur de matières organiques"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Réduction de l'humidité",
+          "Terre de diatomée",
+          "Pièges collants",
+          "Nettoyage régulier"
+        ],
+        "prevention": "Contrôle humidité, rangement hermétique",
+        "biologicalControl": "Prédateurs naturels limités"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Indicateur d'humidité excessive"
+      }
+    },
+    {
+      "id": "anthrenus_verbasci",
+      "name": "Anthrène du bouillon-blanc",
+      "scientificName": "Anthrenus verbasci",
+      "family": "Dermestidae",
+      "genus": "Anthrenus",
+      "description": "L'anthrène du bouillon-blanc est un petit coléoptère dont les larves peuvent causer des dégâts aux textiles et collections.",
+      "confidence": 0.84,
+      "characteristics": [
+        "Corps ovale multicolore",
+        "Écailles colorées",
+        "Antennes en massue",
+        "Taille 2-3 mm"
+      ],
+      "habitat": "Maisons, musées, greniers",
+      "diet": "Pollen (adulte), matières organiques (larve)",
+      "size": "2-3 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Larve velue 4-5 mm",
+        "adult": "2-3 mm",
+        "wingspan": "Non applicable"
+      },
+      "distribution": {
+        "regions": ["Europe", "Amérique du Nord", "Asie"],
+        "countries": ["France", "Allemagne", "États-Unis", "Canada"],
+        "climateZones": ["Tempéré", "Continental"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": false,
+        "winter": false,
+        "details": "Vol de mai à août, larves actives toute l'année"
+      },
+      "habitatDetails": {
+        "primary": "Fleurs (adulte), textiles (larve)",
+        "secondary": ["Greniers", "Placards", "Collections"],
+        "preferences": "Matières d'origine animale"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Nuisible - dégâts aux textiles et collections",
+        "onAnimals": "Aucun impact direct",
+        "onPlants": "Pollinisateur mineur",
+        "onEcosystem": "Décomposeur de matières organiques"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Nettoyage régulier",
+          "Congélation des objets infestés",
+          "Phéromones",
+          "Insecticides spécifiques"
+        ],
+        "prevention": "Stockage hermétique, nettoyage, inspection",
+        "biologicalControl": "Prédateurs naturels limités"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Dégâts irréversibles aux objets de valeur"
+      }
+    },
+    {
+      "id": "xylocopa_violacea",
+      "name": "Abeille charpentière",
+      "scientificName": "Xylocopa violacea",
+      "family": "Apidae",
+      "genus": "Xylocopa",
+      "description": "L'abeille charpentière est un hyménoptère solitaire de grande taille qui creuse des galeries dans le bois pour nidifier.",
+      "confidence": 0.88,
+      "characteristics": [
+        "Corps noir brillant",
+        "Ailes violettes iridescentes",
+        "Grande taille 20-30 mm",
+        "Vol bruyant"
+      ],
+      "habitat": "Jardins, parcs, structures en bois",
+      "diet": "Nectar et pollen de fleurs",
+      "size": "20-30 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Larve dans galerie 15-20 mm",
+        "adult": "20-30 mm",
+        "wingspan": "40-50 mm"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie", "Afrique"],
+        "countries": ["France", "Italie", "Grèce", "Turquie"],
+        "climateZones": ["Méditerranéen", "Tempéré chaud"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": false,
+        "winter": false,
+        "details": "Vol d'avril à septembre"
+      },
+      "habitatDetails": {
+        "primary": "Bois tendres pour nidification",
+        "secondary": ["Jardins fleuris", "Parcs", "Lisières"],
+        "preferences": "Bois non traités, fleurs riches en nectar"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Bénéfique (pollinisation) / Nuisible mineur (bois)",
+        "onAnimals": "Aucun impact significatif",
+        "onPlants": "Pollinisateur efficace",
+        "onEcosystem": "Pollinisateur important"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Traitement du bois",
+          "Bouchage des galeries",
+          "Répulsifs naturels"
+        ],
+        "prevention": "Bois traités, alternatives de nidification",
+        "biologicalControl": "Généralement aucun contrôle nécessaire"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Très faible",
+        "precautions": "Éviter de déranger pendant la nidification",
+        "firstAid": "Piqûre rare mais douloureuse",
+        "warnings": "Espèce généralement pacifique"
+      }
+    },
+    {
+      "id": "vanessa_atalanta",
+      "name": "Vulcain",
+      "scientificName": "Vanessa atalanta",
+      "family": "Nymphalidae",
+      "genus": "Vanessa",
+      "description": "Le vulcain est un papillon migrateur cosmopolite reconnaissable à ses bandes rouges sur fond noir et ses taches blanches.",
+      "confidence": 0.90,
+      "characteristics": [
+        "Ailes noires à bandes rouges",
+        "Taches blanches à l'apex",
+        "Envergure 50-60 mm",
+        "Vol puissant"
+      ],
+      "habitat": "Jardins, parcs, friches, zones fleuries",
+      "diet": "Nectar (adulte), orties (chenille)",
+      "size": "50-60 mm d'envergure",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Chenille épineuse 25-35 mm",
+        "adult": "Corps 25-30 mm",
+        "wingspan": "50-60 mm"
+      },
+      "distribution": {
+        "regions": ["Cosmopolite"],
+        "countries": ["Présent sur tous les continents sauf Antarctique"],
+        "climateZones": ["Tous climats tempérés et tropicaux"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "2-3 générations, migrations saisonnières"
+      },
+      "habitatDetails": {
+        "primary": "Zones fleuries avec orties",
+        "secondary": ["Jardins", "Parcs", "Friches"],
+        "preferences": "Diversité florale, orties pour reproduction"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Très bénéfique - pollinisateur, beauté",
+        "onAnimals": "Proie pour oiseaux et araignées",
+        "onPlants": "Pollinisateur efficace",
+        "onEcosystem": "Indicateur de biodiversité"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Aucun - espèce bénéfique"],
+        "prevention": "Favoriser avec plantes nectarifères et orties",
+        "biologicalControl": "Espèce à protéger"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Espèce migratrice à préserver"
+      }
+    },
+    {
+      "id": "osmia_bicornis",
+      "name": "Osmie rousse",
+      "scientificName": "Osmia bicornis",
+      "family": "Megachilidae",
+      "genus": "Osmia",
+      "description": "L'osmie rousse est une abeille solitaire excellente pollinisatrice qui nidifie dans des cavités et est facile à élever.",
+      "confidence": 0.85,
+      "characteristics": [
+        "Corps velu roux-brun",
+        "Brosse ventrale (femelle)",
+        "Taille 8-14 mm",
+        "Vol rapide et direct"
+      ],
+      "habitat": "Jardins, vergers, lisières, friches",
+      "diet": "Nectar et pollen",
+      "size": "8-14 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Larve dans cellule 6-10 mm",
+        "adult": "8-14 mm",
+        "wingspan": "15-20 mm"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie occidentale"],
+        "countries": ["France", "Allemagne", "Royaume-Uni", "Scandinavie"],
+        "climateZones": ["Tempéré", "Continental"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": false,
+        "autumn": false,
+        "winter": false,
+        "details": "Vol de mars à juin, 1 génération par an"
+      },
+      "habitatDetails": {
+        "primary": "Tiges creuses, trous dans le bois",
+        "secondary": ["Hôtels à insectes", "Bambous", "Roseaux"],
+        "preferences": "Cavités de 6-10 mm de diamètre"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Extrêmement bénéfique - pollinisation efficace",
+        "onAnimals": "Aucun impact négatif",
+        "onPlants": "Pollinisateur spécialisé très efficace",
+        "onEcosystem": "Pollinisateur clé des écosystèmes"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Aucun - espèce précieuse"],
+        "prevention": "Favoriser avec nichoirs et plantes mellifères",
+        "biologicalControl": "Espèce utilisée en pollinisation dirigée"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Piqûre très rare et bénigne",
+        "warnings": "Espèce très docile et bénéfique"
+      }
+    },
+    {
+      "id": "papilio_machaon",
+      "name": "Machaon",
+      "scientificName": "Papilio machaon",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "description": "Le machaon est un grand papillon aux ailes jaunes ornées de motifs noirs et de ocelles bleus et rouges, symbole de beauté naturelle.",
+      "confidence": 0.91,
+      "characteristics": [
+        "Ailes jaunes à motifs noirs",
+        "Ocelles bleus et rouges",
+        "Queue aux ailes postérieures",
+        "Envergure 65-90 mm"
+      ],
+      "habitat": "Jardins, prairies, collines ensoleillées",
+      "diet": "Nectar (adulte), ombellifères (chenille)",
+      "size": "65-90 mm d'envergure",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Chenille 40-45 mm",
+        "adult": "Corps 35-40 mm",
+        "wingspan": "65-90 mm"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie", "Amérique du Nord"],
+        "countries": ["France", "Allemagne", "Canada", "États-Unis"],
+        "climateZones": ["Tempéré", "Continental", "Méditerranéen"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": false,
+        "winter": false,
+        "details": "2-3 générations par an selon le climat"
+      },
+      "habitatDetails": {
+        "primary": "Zones fleuries avec ombellifères",
+        "secondary": ["Jardins", "Prairies", "Collines"],
+        "preferences": "Fenouil, carotte sauvage pour reproduction"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Très bénéfique - pollinisateur, beauté",
+        "onAnimals": "Proie pour oiseaux et araignées",
+        "onPlants": "Pollinisateur efficace",
+        "onEcosystem": "Indicateur de biodiversité"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Aucun - espèce protégée"],
+        "prevention": "Favoriser avec plantes hôtes et nectarifères",
+        "biologicalControl": "Espèce à protéger"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Espèce emblématique à préserver"
+      }
+    },
+    {
+      "id": "rhynchites_bacchus",
+      "name": "Rhynchite de la vigne",
+      "scientificName": "Rhynchites bacchus",
+      "family": "Attelabidae",
+      "genus": "Rhynchites",
+      "description": "Le rhynchite de la vigne est un charançon aux reflets métalliques qui peut causer des dégâts aux vignobles en roulant les feuilles.",
+      "confidence": 0.83,
+      "characteristics": [
+        "Corps métallique cuivré",
+        "Rostre court",
+        "Reflets dorés-verts",
+        "Taille 4-6 mm"
+      ],
+      "habitat": "Vignobles, jardins avec vignes",
+      "diet": "Feuilles et bourgeons de vigne",
+      "size": "4-6 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Larve dans feuille roulée 4-6 mm",
+        "adult": "4-6 mm",
+        "wingspan": "Non applicable"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie occidentale"],
+        "countries": ["France", "Italie", "Espagne", "Allemagne"],
+        "climateZones": ["Méditerranéen", "Tempéré"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": false,
+        "winter": false,
+        "details": "Actif de mai à août"
+      },
+      "habitatDetails": {
+        "primary": "Vignes cultivées et sauvages",
+        "secondary": ["Jardins", "Coteaux", "Lisières"],
+        "preferences": "Jeunes pousses de vigne"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Nuisible modéré - dégâts aux vignobles",
+        "onAnimals": "Proie pour oiseaux et prédateurs",
+        "onPlants": "Défoliation partielle, affaiblissement",
+        "onEcosystem": "Herbivore spécialisé"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Ramassage des feuilles roulées",
+          "Traitements ciblés",
+          "Taille sanitaire"
+        ],
+        "prevention": "Surveillance, prophylaxie",
+        "biologicalControl": "Prédateurs naturels"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Surveillance nécessaire en viticulture"
+      }
+    },
+    {
+      "id": "eurygaster_maura",
+      "name": "Punaise des céréales",
+      "scientificName": "Eurygaster maura",
+      "family": "Scutelleridae",
+      "genus": "Eurygaster",
+      "description": "La punaise des céréales est un hémiptère ravageur des cultures de blé qui peut causer des pertes de rendement importantes.",
+      "confidence": 0.87,
+      "characteristics": [
+        "Corps ovale brun-gris",
+        "Scutellum développé",
+        "Antennes à 5 segments",
+        "Taille 10-12 mm"
+      ],
+      "habitat": "Cultures de céréales, prairies",
+      "diet": "Sève de graminées, grains de céréales",
+      "size": "10-12 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Nymphe de 2-10 mm",
+        "adult": "10-12 mm",
+        "wingspan": "Ailes membraneuses"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie", "Afrique du Nord"],
+        "countries": ["France", "Espagne", "Turquie", "Russie"],
+        "climateZones": ["Méditerranéen", "Continental", "Steppique"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": false,
+        "winter": false,
+        "details": "1 génération par an, hibernation adulte"
+      },
+      "habitatDetails": {
+        "primary": "Champs de blé, orge, avoine",
+        "secondary": ["Prairies", "Graminées sauvages"],
+        "preferences": "Céréales en épiaison"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Nuisible - pertes de rendement et qualité",
+        "onAnimals": "Proie pour oiseaux et prédateurs",
+        "onPlants": "Piqûres-succion, échaudage des grains",
+        "onEcosystem": "Herbivore des écosystèmes céréaliers"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Surveillance des populations",
+          "Insecticides ciblés",
+          "Variétés résistantes"
+        ],
+        "prevention": "Rotation, surveillance, lutte intégrée",
+        "biologicalControl": "Prédateurs et parasitoïdes naturels"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Surveillance nécessaire en céréaliculture"
+      }
+    },
+    {
+      "id": "panorpa_communis",
+      "name": "Panorpe commune",
+      "scientificName": "Panorpa communis",
+      "family": "Panorpidae",
+      "genus": "Panorpa",
+      "description": "La panorpe commune est un mécoptère reconnaissable à son rostre allongé et aux taches sur ses ailes, prédateur d'insectes morts.",
+      "confidence": 0.79,
+      "characteristics": [
+        "Rostre allongé",
+        "Ailes tachetées",
+        "Abdomen en pince (mâle)",
+        "Taille 12-15 mm"
+      ],
+      "habitat": "Forêts humides, lisières, jardins ombragés",
+      "diet": "Insectes morts, matière organique",
+      "size": "12-15 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Larve terricole 10-15 mm",
+        "adult": "12-15 mm",
+        "wingspan": "20-25 mm"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie occidentale"],
+        "countries": ["France", "Allemagne", "Royaume-Uni", "Scandinavie"],
+        "climateZones": ["Tempéré", "Continental"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": false,
+        "winter": false,
+        "details": "Vol de mai à septembre"
+      },
+      "habitatDetails": {
+        "primary": "Sous-bois humides",
+        "secondary": ["Jardins ombragés", "Haies", "Compost"],
+        "preferences": "Zones riches en matière organique"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Bénéfique - décomposeur, prédateur",
+        "onAnimals": "Nécrophage, prédateur d'insectes",
+        "onPlants": "Aucun impact direct",
+        "onEcosystem": "Recycleur important de matière organique"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Aucun - espèce bénéfique"],
+        "prevention": "Préserver les habitats humides",
+        "biologicalControl": "Auxiliaire naturel"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Espèce inoffensive et utile"
+      }
+    },
+    {
+      "id": "embia_ramburi",
+      "name": "Embie",
+      "scientificName": "Embia ramburi",
+      "family": "Embiidae",
+      "genus": "Embia",
+      "description": "L'embie est un embioptère rare qui tisse des galeries de soie sous les pierres et se nourrit de matières végétales.",
+      "confidence": 0.76,
+      "characteristics": [
+        "Corps allongé brun",
+        "Pattes antérieures renflées",
+        "Aptère (femelle)",
+        "Taille 8-12 mm"
+      ],
+      "habitat": "Sous les pierres, écorces, sol",
+      "diet": "Débris végétaux, lichens, mousses",
+      "size": "8-12 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Développement direct 2-8 mm",
+        "adult": "8-12 mm",
+        "wingspan": "12-15 mm (mâle ailé)"
+      },
+      "distribution": {
+        "regions": ["Méditerranée", "Régions chaudes"],
+        "countries": ["France (Sud)", "Espagne", "Italie", "Grèce"],
+        "climateZones": ["Méditerranéen", "Subtropical"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "Actif de mars à novembre"
+      },
+      "habitatDetails": {
+        "primary": "Galeries de soie sous pierres",
+        "secondary": ["Écorces", "Litière", "Murs"],
+        "preferences": "Endroits secs et abrités"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Impact négligeable",
+        "onAnimals": "Proie pour petits prédateurs",
+        "onPlants": "Décomposeur de matière végétale",
+        "onEcosystem": "Recycleur discret"
+      },
+      "controlPrevention": {
+        "controlMethods": ["Aucun - espèce rare"],
+        "prevention": "Préserver les habitats naturels",
+        "biologicalControl": "Espèce à protéger"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Espèce rare et discrète"
+      }
+    },
+    {
+      "id": "gryllotalpa_gryllotalpa",
+      "name": "Courtilière commune",
+      "scientificName": "Gryllotalpa gryllotalpa",
+      "family": "Gryllotalpidae",
+      "genus": "Gryllotalpa",
+      "description": "La courtilière est un orthoptère fouisseur aux pattes antérieures adaptées au creusement, vivant dans des galeries souterraines.",
+      "confidence": 0.88,
+      "characteristics": [
+        "Pattes antérieures fouisseuses",
+        "Corps cylindrique brun",
+        "Élytres courts",
+        "Taille 35-50 mm"
+      ],
+      "habitat": "Sols humides, jardins, prairies",
+      "diet": "Racines, vers, larves souterraines",
+      "size": "35-50 mm",
+      "isDangerous": false,
+      "sizeInfo": {
+        "larva": "Nymphe souterraine 10-40 mm",
+        "adult": "35-50 mm",
+        "wingspan": "Ailes membraneuses repliées"
+      },
+      "distribution": {
+        "regions": ["Europe", "Asie", "Afrique du Nord"],
+        "countries": ["France", "Espagne", "Italie", "Allemagne"],
+        "climateZones": ["Tempéré", "Méditerranéen"]
+      },
+      "activeSeasons": {
+        "spring": true,
+        "summer": true,
+        "autumn": true,
+        "winter": false,
+        "details": "Actif de mars à octobre, hibernation"
+      },
+      "habitatDetails": {
+        "primary": "Galeries dans sol humide",
+        "secondary": ["Jardins", "Prairies", "Bords d'eau"],
+        "preferences": "Sols meubles et humides"
+      },
+      "impactOnOrganisms": {
+        "onHumans": "Nuisible modéré - dégâts aux racines",
+        "onAnimals": "Proie pour taupes et oiseaux",
+        "onPlants": "Dégâts aux racines et jeunes plants",
+        "onEcosystem": "Aérateur de sol, prédateur souterrain"
+      },
+      "controlPrevention": {
+        "controlMethods": [
+          "Pièges à bière",
+          "Nématodes entomopathogènes",
+          "Drainage du sol"
+        ],
+        "prevention": "Réduire l'humidité, bêchage",
+        "biologicalControl": "Prédateurs naturels du sol"
+      },
+      "safetyAdvice": {
+        "dangerLevel": "Aucun",
+        "precautions": "Aucune",
+        "firstAid": "Non applicable",
+        "warnings": "Espèce en déclin, à préserver"
+      }
+    }
+  ]
+}

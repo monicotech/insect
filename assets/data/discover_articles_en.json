@@ -1,0 +1,57 @@
+[
+  {
+    "id": "article_1",
+    "title": "Night Pollination: The Ballet of Moths",
+    "subtitle": "Discover the unsung heroes of nocturnal pollination",
+    "body": "# Nocturnal Pollinators\n\nMoths play a crucial role in pollination, often overlooked compared to their diurnal cousins. These fascinating creatures visit flowers during the night, carrying pollen from one plant to another.\n\n## Remarkable Adaptations\n\nMoths have developed extraordinary adaptations:\n- **Night vision**: Their compound eyes capture the slightest glimmer\n- **Sensitive antennae**: Detect floral pheromones from a distance\n- **Silent flight**: Avoid nocturnal predators\n\n## Ecological Impact\n\nThese nocturnal pollinators are essential for:\n- Reproduction of many wild plants\n- Maintaining biodiversity\n- Balance of forest ecosystems\n\n*Let's protect these guardians of the night by reducing artificial lighting.*",
+    "imageUrl": "assets/images_articles/id1.png",
+    "category": "Ecology",
+    "tags": ["pollination", "moths", "ecosystem", "biodiversity"],
+    "readMinutes": 4,
+    "sourceUrl": "https://example.com/moth-pollination"
+  },
+  {
+    "id": "article_2",
+    "title": "Miniature Architects: Ants & Tunnels",
+    "subtitle": "The sophisticated engineering of ant colonies",
+    "body": "# Ant Architecture\n\nAnts are true engineers, capable of building complex structures that rival our greatest architectural achievements.\n\n## Construction Techniques\n\nAnts use several techniques:\n- **Coordinated excavation**: Teamwork for digging\n- **Material transport**: Each ant carries up to 50 times its weight\n- **Natural ventilation**: Sophisticated air circulation system\n\n## Types of Structures\n\n### Underground Anthills\n- Specialized chambers (nursery, storage, waste)\n- Optimized connection tunnels\n- Drainage systems\n\n### Aerial Nests\n- Woven leaf structures\n- Living bridges between branches\n- Weather protection\n\n## Lessons for Humanity\n\nStudying ant architecture inspires:\n- New construction materials\n- Ecological ventilation systems\n- Optimization algorithms",
+    "imageUrl": "assets/images_articles/id2.png",
+    "category": "Behavior",
+    "tags": ["ants", "architecture", "engineering", "colonies"],
+    "readMinutes": 5,
+    "sourceUrl": "https://example.com/ant-architecture"
+  },
+  {
+    "id": "article_3",
+    "title": "Why Do Beetles Dominate the Planet?",
+    "subtitle": "The secrets of beetle evolutionary success",
+    "body": "# Beetle Domination\n\nWith over 400,000 described species, beetles represent 25% of all known animal species. Their evolutionary success is remarkable.\n\n## Key Adaptations\n\n### Protective Elytra\n- Hardened forewings\n- Protection against predators\n- Resistance to extreme conditions\n\n### Dietary Diversity\n- Herbivores, carnivores, detritivores\n- Advanced ecological specialization\n- Exploitation of all niches\n\n### Complete Metamorphosis\n- Larvae and adults occupy different niches\n- Reduced intraspecific competition\n- Resource optimization\n\n## Ecological Roles\n\nBeetles are essential for:\n- **Decomposition**: Recycling organic matter\n- **Pollination**: Many pollinating species\n- **Biological control**: Predators of other insects\n\n## Current Threats\n\nDespite their success, they face:\n- Habitat destruction\n- Climate change\n- Chemical pollution\n\n*Protecting beetles is crucial for maintaining ecological balance.*",
+    "imageUrl": "assets/images_articles/id3.png",
+    "category": "Evolution",
+    "tags": ["beetles", "evolution", "biodiversity", "ecology"],
+    "readMinutes": 6,
+    "sourceUrl": "https://example.com/beetle-evolution"
+  },
+  {
+    "id": "article_4",
+    "title": "Chemical Communication in Insects",
+    "subtitle": "The secret language of pheromones",
+    "body": "# The Invisible World of Pheromones\n\nInsects communicate primarily through chemical signals called pheromones. This invisible language governs their social behavior.\n\n## Types of Pheromones\n\n### Sex Pheromones\n- Partner attraction\n- Species recognition\n- Reproductive synchronization\n\n### Alarm Pheromones\n- Danger signal\n- Defense mobilization\n- Escape coordination\n\n### Trail Pheromones\n- Path marking\n- Food guidance\n- Collective organization\n\n## Detection Mechanisms\n\nInsects detect pheromones through:\n- **Specialized antennae**: Ultra-sensitive chemical receptors\n- **Jacobson's organs**: Fine molecular analysis\n- **Neural processing**: Signal interpretation\n\n## Practical Applications\n\nPheromone research enables:\n- Biological pest control\n- Selective species trapping\n- Reproductive disruption\n\n*An ecological approach to crop protection.*",
+    "imageUrl": "assets/images_articles/id4.png",
+    "category": "Anatomy",
+    "tags": ["pheromones", "communication", "behavior", "chemistry"],
+    "readMinutes": 4,
+    "sourceUrl": "https://example.com/pheromone-communication"
+  },
+  {
+    "id": "article_5",
+    "title": "Observing Dragonflies: A Practical Guide",
+    "subtitle": "Techniques and tips for dragonfly observation",
+    "body": "# The Art of Observing Dragonflies\n\nDragonflies are among the most spectacular insects to observe. Here's a guide to maximize your chances of seeing them.\n\n## Best Times\n\n### Weather Conditions\n- Sunny and calm days\n- Temperature between 20-30°C\n- No strong wind\n\n### Optimal Hours\n- Mid-morning (10am-12pm)\n- Late afternoon (4pm-6pm)\n- Avoid the hottest hours\n\n## Favorable Habitats\n\n### Water Bodies\n- Ponds and pools\n- Slow-flowing rivers\n- Wetlands\n\n### Vegetation\n- Reeds and rushes\n- Aquatic plants\n- Trees along water edges\n\n## Observation Techniques\n\n### Recommended Equipment\n- 8x32 or 10x42 binoculars\n- Camera with telephoto lens\n- Field notebook\n\n### Approach\n- Slow and gradual movements\n- Avoid sudden gestures\n- Patience and perseverance\n\n## Identification\n\nImportant criteria:\n- Body size and color\n- Wing patterns\n- Flight behavior\n- Preferred habitat\n\n*Observing dragonflies is an excellent way to discover aquatic biodiversity.*",
+    "imageUrl": "assets/images_articles/id5.png",
+    "category": "Observation",
+    "tags": ["dragonflies", "observation", "identification", "nature"],
+    "readMinutes": 5,
+    "sourceUrl": "https://example.com/dragonfly-observation"
+  }
+]

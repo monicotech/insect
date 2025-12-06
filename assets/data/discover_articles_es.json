@@ -1,0 +1,57 @@
+[
+  {
+    "id": "article_1",
+    "title": "Polinización Nocturna: El Ballet de las Polillas",
+    "subtitle": "Descubre los héroes desconocidos de la polinización nocturna",
+    "body": "# Polinizadores Nocturnos\n\nLas polillas juegan un papel crucial en la polinización, a menudo pasado por alto en comparación con sus primos diurnos. Estas criaturas fascinantes visitan las flores durante la noche, transportando polen de una planta a otra.\n\n## Adaptaciones Notables\n\nLas polillas han desarrollado adaptaciones extraordinarias:\n- **Visión nocturna**: Sus ojos compuestos captan el menor destello\n- **Antenas sensibles**: Detectan feromonas florales a distancia\n- **Vuelo silencioso**: Evitan depredadores nocturnos\n\n## Impacto Ecológico\n\nEstos polinizadores nocturnos son esenciales para:\n- La reproducción de muchas plantas silvestres\n- El mantenimiento de la biodiversidad\n- El equilibrio de los ecosistemas forestales\n\n*Protejamos a estos guardianes de la noche reduciendo la iluminación artificial.*",
+    "imageUrl": "assets/images_articles/id1.png",
+    "category": "Ecología",
+    "tags": ["polinización", "polillas", "ecosistema", "biodiversidad"],
+    "readMinutes": 4,
+    "sourceUrl": "https://example.com/moth-pollination"
+  },
+  {
+    "id": "article_2",
+    "title": "Arquitectos Miniatura: Hormigas y Túneles",
+    "subtitle": "La ingeniería sofisticada de las colonias de hormigas",
+    "body": "# Arquitectura de Hormigas\n\nLas hormigas son verdaderas ingenieras, capaces de construir estructuras complejas que rivalizan con nuestros mayores logros arquitectónicos.\n\n## Técnicas de Construcción\n\nLas hormigas utilizan varias técnicas:\n- **Excavación coordinada**: Trabajo en equipo para cavar\n- **Transporte de materiales**: Cada hormiga carga hasta 50 veces su peso\n- **Ventilación natural**: Sistema sofisticado de circulación de aire\n\n## Tipos de Estructuras\n\n### Hormigueros Subterráneos\n- Cámaras especializadas (guardería, almacenamiento, desechos)\n- Túneles de conexión optimizados\n- Sistemas de drenaje\n\n### Nidos Aéreos\n- Estructuras de hojas tejidas\n- Puentes vivientes entre ramas\n- Protección contra el clima\n\n## Lecciones para la Humanidad\n\nEl estudio de la arquitectura de hormigas inspira:\n- Nuevos materiales de construcción\n- Sistemas de ventilación ecológicos\n- Algoritmos de optimización",
+    "imageUrl": "assets/images_articles/id2.png",
+    "category": "Comportamiento",
+    "tags": ["hormigas", "arquitectura", "ingeniería", "colonias"],
+    "readMinutes": 5,
+    "sourceUrl": "https://example.com/ant-architecture"
+  },
+  {
+    "id": "article_3",
+    "title": "¿Por Qué los Escarabajos Dominan el Planeta?",
+    "subtitle": "Los secretos del éxito evolutivo de los escarabajos",
+    "body": "# La Dominación de los Escarabajos\n\nCon más de 400,000 especies descritas, los escarabajos representan el 25% de todas las especies animales conocidas. Su éxito evolutivo es notable.\n\n## Adaptaciones Clave\n\n### Élitros Protectores\n- Alas anteriores endurecidas\n- Protección contra depredadores\n- Resistencia a condiciones extremas\n\n### Diversidad Alimentaria\n- Herbívoros, carnívoros, detritívoros\n- Especialización ecológica avanzada\n- Explotación de todos los nichos\n\n### Metamorfosis Completa\n- Larvas y adultos ocupan nichos diferentes\n- Reducción de competencia intraespecífica\n- Optimización de recursos\n\n## Roles Ecológicos\n\nLos escarabajos son esenciales para:\n- **Descomposición**: Reciclaje de materia orgánica\n- **Polinización**: Muchas especies polinizadoras\n- **Control biológico**: Depredadores de otros insectos\n\n## Amenazas Actuales\n\nA pesar de su éxito, enfrentan:\n- Destrucción de hábitats\n- Cambio climático\n- Contaminación química\n\n*La protección de los escarabajos es crucial para mantener el equilibrio ecológico.*",
+    "imageUrl": "assets/images_articles/id3.png",
+    "category": "Evolución",
+    "tags": ["escarabajos", "evolución", "biodiversidad", "ecología"],
+    "readMinutes": 6,
+    "sourceUrl": "https://example.com/beetle-evolution"
+  },
+  {
+    "id": "article_4",
+    "title": "Comunicación Química en Insectos",
+    "subtitle": "El lenguaje secreto de las feromonas",
+    "body": "# El Mundo Invisible de las Feromonas\n\nLos insectos se comunican principalmente a través de señales químicas llamadas feromonas. Este lenguaje invisible gobierna su comportamiento social.\n\n## Tipos de Feromonas\n\n### Feromonas Sexuales\n- Atracción de parejas\n- Reconocimiento de especies\n- Sincronización reproductiva\n\n### Feromonas de Alarma\n- Señal de peligro\n- Movilización de defensas\n- Coordinación de escape\n\n### Feromonas de Rastro\n- Marcado de caminos\n- Guía hacia la comida\n- Organización colectiva\n\n## Mecanismos de Detección\n\nLos insectos detectan feromonas a través de:\n- **Antenas especializadas**: Receptores químicos ultra-sensibles\n- **Órganos de Jacobson**: Análisis fino de moléculas\n- **Procesamiento neuronal**: Interpretación de señales\n\n## Aplicaciones Prácticas\n\nLa investigación sobre feromonas permite:\n- Control biológico de plagas\n- Trampeo selectivo de especies\n- Disrupción reproductiva\n\n*Un enfoque ecológico para la protección de cultivos.*",
+    "imageUrl": "assets/images_articles/id4.png",
+    "category": "Anatomía",
+    "tags": ["feromonas", "comunicación", "comportamiento", "química"],
+    "readMinutes": 4,
+    "sourceUrl": "https://example.com/pheromone-communication"
+  },
+  {
+    "id": "article_5",
+    "title": "Observar Libélulas: Guía Práctica",
+    "subtitle": "Técnicas y consejos para la observación de libélulas",
+    "body": "# El Arte de Observar Libélulas\n\nLas libélulas están entre los insectos más espectaculares para observar. Aquí tienes una guía para maximizar tus posibilidades de verlas.\n\n## Mejores Momentos\n\n### Condiciones Meteorológicas\n- Días soleados y tranquilos\n- Temperatura entre 20-30°C\n- Sin viento fuerte\n\n### Horas Óptimas\n- Media mañana (10am-12pm)\n- Final de tarde (4pm-6pm)\n- Evitar las horas más calurosas\n\n## Hábitats Favorables\n\n### Cuerpos de Agua\n- Estanques y charcas\n- Ríos de corriente lenta\n- Humedales\n\n### Vegetación\n- Juncos y cañas\n- Plantas acuáticas\n- Árboles en bordes de agua\n\n## Técnicas de Observación\n\n### Equipo Recomendado\n- Binoculares 8x32 o 10x42\n- Cámara con teleobjetivo\n- Cuaderno de campo\n\n### Aproximación\n- Movimientos lentos y graduales\n- Evitar gestos bruscos\n- Paciencia y perseverancia\n\n## Identificación\n\nCriterios importantes:\n- Tamaño y color del cuerpo\n- Patrones de las alas\n- Comportamiento de vuelo\n- Hábitat preferido\n\n*Observar libélulas es una excelente manera de descubrir la biodiversidad acuática.*",
+    "imageUrl": "assets/images_articles/id5.png",
+    "category": "Observación",
+    "tags": ["libélulas", "observación", "identificación", "naturaleza"],
+    "readMinutes": 5,
+    "sourceUrl": "https://example.com/dragonfly-observation"
+  }
+]

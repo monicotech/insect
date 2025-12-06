@@ -1,0 +1,57 @@
+[
+  {
+    "id": "article_1",
+    "title": "Pollinisation de nuit : le ballet des papillons de nuit",
+    "subtitle": "Découvrez les héros méconnus de la pollinisation nocturne",
+    "body": "# Les pollinisateurs nocturnes\n\nLes papillons de nuit jouent un rôle crucial dans la pollinisation, souvent négligé par rapport à leurs cousins diurnes. Ces créatures fascinantes visitent les fleurs pendant la nuit, transportant le pollen d'une plante à l'autre.\n\n## Adaptations remarquables\n\nLes papillons de nuit ont développé des adaptations extraordinaires :\n- **Vision nocturne** : Leurs yeux composés captent la moindre lueur\n- **Antennes sensibles** : Détectent les phéromones florales à distance\n- **Vol silencieux** : Évitent les prédateurs nocturnes\n\n## Impact écologique\n\nCes pollinisateurs nocturnes sont essentiels pour :\n- La reproduction de nombreuses plantes sauvages\n- Le maintien de la biodiversité\n- L'équilibre des écosystèmes forestiers\n\n*Protégeons ces gardiens de la nuit en réduisant l'éclairage artificiel.*",
+    "imageUrl": "assets/images_articles/id1.png",
+    "category": "Écologie",
+    "tags": ["pollinisation", "papillons de nuit", "écosystème", "biodiversité"],
+    "readMinutes": 4,
+    "sourceUrl": "https://example.com/moth-pollination"
+  },
+  {
+    "id": "article_2",
+    "title": "Les architectes miniatures : fourmis & tunnels",
+    "subtitle": "L'ingénierie sophistiquée des colonies de fourmis",
+    "body": "# L'architecture des fourmis\n\nLes fourmis sont de véritables ingénieures, capables de construire des structures complexes qui rivalisent avec nos plus grandes réalisations architecturales.\n\n## Techniques de construction\n\nLes fourmis utilisent plusieurs techniques :\n- **Excavation coordonnée** : Travail en équipe pour creuser\n- **Transport de matériaux** : Chaque fourmi porte jusqu'à 50 fois son poids\n- **Ventilation naturelle** : Système de circulation d'air sophistiqué\n\n## Types de structures\n\n### Fourmilières souterraines\n- Chambres spécialisées (nurserie, stockage, déchets)\n- Tunnels de connexion optimisés\n- Systèmes de drainage\n\n### Nids aériens\n- Structures en feuilles tissées\n- Ponts vivants entre branches\n- Protection contre les intempéries\n\n## Leçons pour l'humanité\n\nL'étude de l'architecture des fourmis inspire :\n- Nouveaux matériaux de construction\n- Systèmes de ventilation écologiques\n- Algorithmes d'optimisation",
+    "imageUrl": "assets/images_articles/id2.png",
+    "category": "Comportement",
+    "tags": ["fourmis", "architecture", "ingénierie", "colonies"],
+    "readMinutes": 5,
+    "sourceUrl": "https://example.com/ant-architecture"
+  },
+  {
+    "id": "article_3",
+    "title": "Pourquoi les coléoptères dominent la planète ?",
+    "subtitle": "Les secrets du succès évolutif des scarabées",
+    "body": "# La domination des coléoptères\n\nAvec plus de 400 000 espèces décrites, les coléoptères représentent 25% de toutes les espèces animales connues. Leur succès évolutif est remarquable.\n\n## Adaptations clés\n\n### Élytres protectrices\n- Ailes antérieures durcies\n- Protection contre les prédateurs\n- Résistance aux conditions extrêmes\n\n### Diversité alimentaire\n- Herbivores, carnivores, détritivores\n- Spécialisation écologique poussée\n- Exploitation de toutes les niches\n\n### Métamorphose complète\n- Larves et adultes occupent des niches différentes\n- Réduction de la compétition intraspécifique\n- Optimisation des ressources\n\n## Rôles écologiques\n\nLes coléoptères sont essentiels pour :\n- **Décomposition** : Recyclage de la matière organique\n- **Pollinisation** : Nombreuses espèces pollinisatrices\n- **Contrôle biologique** : Prédateurs d'autres insectes\n\n## Menaces actuelles\n\nMalgré leur succès, ils font face à :\n- Destruction d'habitats\n- Changement climatique\n- Pollution chimique\n\n*La protection des coléoptères est cruciale pour maintenir l'équilibre écologique.*",
+    "imageUrl": "assets/images_articles/id3.png",
+    "category": "Évolution",
+    "tags": ["coléoptères", "évolution", "biodiversité", "écologie"],
+    "readMinutes": 6,
+    "sourceUrl": "https://example.com/beetle-evolution"
+  },
+  {
+    "id": "article_4",
+    "title": "Communication chimique chez les insectes",
+    "subtitle": "Le langage secret des phéromones",
+    "body": "# Le monde invisible des phéromones\n\nLes insectes communiquent principalement par des signaux chimiques appelés phéromones. Ce langage invisible régit leur comportement social.\n\n## Types de phéromones\n\n### Phéromones sexuelles\n- Attraction des partenaires\n- Reconnaissance d'espèce\n- Synchronisation reproductive\n\n### Phéromones d'alarme\n- Signal de danger\n- Mobilisation des défenses\n- Coordination des fuites\n\n### Phéromones de piste\n- Marquage des chemins\n- Guidage vers la nourriture\n- Organisation collective\n\n## Mécanismes de détection\n\nLes insectes détectent les phéromones grâce à :\n- **Antennes spécialisées** : Récepteurs chimiques ultra-sensibles\n- **Organes de Jacobson** : Analyse fine des molécules\n- **Traitement neuronal** : Interprétation des signaux\n\n## Applications pratiques\n\nLa recherche sur les phéromones permet :\n- Lutte biologique contre les ravageurs\n- Piégeage sélectif d'espèces\n- Perturbation de la reproduction\n\n*Une approche écologique pour la protection des cultures.*",
+    "imageUrl": "assets/images_articles/id4.png",
+    "category": "Anatomie",
+    "tags": ["phéromones", "communication", "comportement", "chimie"],
+    "readMinutes": 4,
+    "sourceUrl": "https://example.com/pheromone-communication"
+  },
+  {
+    "id": "article_5",
+    "title": "Observer les libellules : guide pratique",
+    "subtitle": "Techniques et conseils pour l'observation des libellules",
+    "body": "# L'art d'observer les libellules\n\nLes libellules sont parmi les insectes les plus spectaculaires à observer. Voici un guide pour maximiser vos chances de les voir.\n\n## Meilleurs moments\n\n### Conditions météorologiques\n- Journées ensoleillées et calmes\n- Température entre 20-30°C\n- Absence de vent fort\n\n### Heures optimales\n- Milieu de matinée (10h-12h)\n- Fin d'après-midi (16h-18h)\n- Éviter les heures les plus chaudes\n\n## Habitats favorables\n\n### Points d'eau\n- Étangs et mares\n- Rivières à courant lent\n- Zones humides\n\n### Végétation\n- Roseaux et joncs\n- Plantes aquatiques\n- Arbres en bordure d'eau\n\n## Techniques d'observation\n\n### Équipement recommandé\n- Jumelles 8x32 ou 10x42\n- Appareil photo avec téléobjectif\n- Carnet de terrain\n\n### Approche\n- Mouvements lents et progressifs\n- Éviter les gestes brusques\n- Patience et persévérance\n\n## Identification\n\nCritères importants :\n- Taille et couleur du corps\n- Motifs des ailes\n- Comportement de vol\n- Habitat préféré\n\n*L'observation des libellules est un excellent moyen de découvrir la biodiversité aquatique.*",
+    "imageUrl": "assets/images_articles/id5.png",
+    "category": "Observation",
+    "tags": ["libellules", "observation", "identification", "nature"],
+    "readMinutes": 5,
+    "sourceUrl": "https://example.com/dragonfly-observation"
+  }
+]

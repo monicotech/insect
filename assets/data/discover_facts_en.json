@@ -1,0 +1,102 @@
+[
+  {
+    "id": "fact_1",
+    "title": "Bees can recognize faces",
+    "emoji": "👀",
+    "summary": "Bees have the remarkable ability to recognize and memorize human faces.",
+    "details": "Scientific studies have shown that bees can learn to recognize human faces using the same mechanisms they use to identify different flowers. They process faces as complex patterns and can memorize them for several days. This surprising cognitive ability shows the remarkable intelligence of these small insects.",
+    "source": "University of Cambridge Research, 2005",
+    "category": "Behavior",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_2",
+    "title": "Some beetles navigate by the Milky Way",
+    "emoji": "✨",
+    "summary": "Dung beetles use the Milky Way as a compass to orient themselves at night.",
+    "details": "Dung beetles are the first known insects to use the Milky Way for navigation. When rolling their dung balls, they regularly stop to 'dance' on their ball, observing the sky to maintain their straight course. This revolutionary discovery shows that even the smallest animals can use astronomical landmarks for orientation.",
+    "source": "Current Biology, University of Lund, 2013",
+    "category": "Navigation",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_3",
+    "title": "Cicadas produce immense sound for their size",
+    "emoji": "🦗",
+    "summary": "Cicada songs can reach 120 decibels, the level of a rock concert.",
+    "details": "Male cicadas produce their characteristic song through specialized organs called tymbals. These structures can generate sounds reaching 120 decibels nearby, equivalent to the noise of a jackhammer or rock concert. It's proportionally one of the loudest sounds in the animal kingdom. Fortunately, cicadas have natural 'earplugs' to protect their own hearing!",
+    "source": "Journal of Experimental Biology, 2019",
+    "category": "Acoustics",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_4",
+    "title": "Ants have been farming mushrooms for 50 million years",
+    "emoji": "🍄",
+    "summary": "Some ants practice agriculture long before humanity.",
+    "details": "Leafcutter ants from South America have been cultivating mushrooms in their nests for about 50 million years. They cut leaves that they chew to create compost, on which they grow specific mushrooms. These ants have even developed natural antibiotics to protect their crops from diseases. They are true expert farmers!",
+    "source": "Proceedings of the National Academy of Sciences, 2017",
+    "category": "Agriculture",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_5",
+    "title": "Butterflies taste with their feet",
+    "emoji": "🦋",
+    "summary": "Butterflies have taste receptors on their feet to identify plants.",
+    "details": "Female butterflies have chemoreceptors on their feet that allow them to 'taste' leaves by walking on them. This ability is crucial for identifying the right host plants where to lay their eggs. Each butterfly species has specific preferences, and these taste receptors allow them to make the right choice to ensure their offspring's survival.",
+    "source": "Annual Review of Entomology, 2018",
+    "category": "Anatomy",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_6",
+    "title": "Dragonflies have 360-degree vision",
+    "emoji": "👁️",
+    "summary": "Dragonfly compound eyes offer them complete panoramic vision.",
+    "details": "Dragonflies have up to 30,000 facets per eye, giving them 360-degree vision and exceptional motion perception. They can see in almost all directions simultaneously and detect movements that the human eye cannot perceive. This extraordinary vision makes them formidable hunters with a 95% success rate in their attacks.",
+    "source": "Nature Communications, 2017",
+    "category": "Vision",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_7",
+    "title": "Bees dance to communicate",
+    "emoji": "💃",
+    "summary": "The bee dance indicates the direction and distance of food sources.",
+    "details": "Worker bees use a 'waggle dance' to communicate flower locations to their sisters. The angle of the dance relative to vertical indicates direction relative to the sun, while the duration of waggling indicates distance. The longer the dance lasts, the farther the food source. It's a remarkably precise communication system!",
+    "source": "Karl von Frisch, Nobel Prize 1973",
+    "category": "Communication",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_8",
+    "title": "Some insects survive freezing",
+    "emoji": "❄️",
+    "summary": "Some insects produce natural antifreeze to survive winter.",
+    "details": "Some insects like leaf beetles and crane flies produce antifreeze proteins and glycols that prevent ice crystal formation in their cells. These adaptations allow them to survive temperatures of -40°C or less. They enter a diapause state where their metabolism slows dramatically, allowing them to spend winter in a quasi-hibernation state.",
+    "source": "Annual Review of Physiology, 2016",
+    "category": "Adaptation",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_9",
+    "title": "Termites build natural skyscrapers",
+    "emoji": "🏗️",
+    "summary": "Termite mounds can reach 9 meters high, 3000 times the size of a termite.",
+    "details": "Giant termite mounds in Africa are engineering marvels. Proportionally, it's like humans building 5-kilometer-high towers! These complex structures include sophisticated ventilation systems, specialized chambers for mushroom farming, and drainage tunnels. The temperature inside remains constant thanks to a passive air circulation system.",
+    "source": "Journal of Theoretical Biology, 2015",
+    "category": "Architecture",
+    "bookmarked": false
+  },
+  {
+    "id": "fact_10",
+    "title": "Mosquitoes beat their wings 800 times per second",
+    "emoji": "🦟",
+    "summary": "Mosquito wing beat frequency creates their characteristic buzzing.",
+    "details": "The annoying buzz of mosquitoes is produced by their wings beating between 300 and 800 times per second depending on the species. This high frequency allows them to fly with great maneuverability despite their small size. Interesting fact: male and female mosquitoes have different frequencies, and they use this to recognize each other during mating!",
+    "source": "Journal of Experimental Biology, 2020",
+    "category": "Flight",
+    "bookmarked": false
+  }
+]
