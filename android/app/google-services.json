@@ -9,7 +9,7 @@
       "client_info": {
         "mobilesdk_app_id": "1:127693297718:android:38cf775ea2fb0a72e82097",
         "android_client_info": {
-          "package_name": "com.bug.finder.ai"
+          "package_name": "com.bug.finder"
         }
       },
       "oauth_client": [],

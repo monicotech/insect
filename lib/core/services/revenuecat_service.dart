@@ -144,18 +144,46 @@ class PurchaseProvider extends GetxController {
 
       if (offerings.all.isEmpty) {
         debugPrint("❌ No offerings available");
-        errorMessage = "No subscription offers available";
+        errorMessage = "No subscription offers available. Check App Store Connect configuration.";
         _packages = [];
         update();
         return;
       }
 
-      // Essayer d'abord "offering", puis "default", puis current
+      // Essayer d'abord "unlimited", puis "default", puis current
       Offering? targetOffering = offerings.getOffering("unlimited");
       targetOffering ??= offerings.getOffering("default");
       targetOffering ??= offerings.current;
       
       debugPrint("🎯 Target offering: ${targetOffering?.identifier}");
+      
+      if (targetOffering != null) {
+        debugPrint("📋 Offering details:");
+        debugPrint("   - Identifier: ${targetOffering.identifier}");
+        debugPrint("   - Server description: ${targetOffering.serverDescription}");
+        debugPrint("   - Available packages: ${targetOffering.availablePackages.length}");
+        
+        // Log details of each package
+        for (var package in targetOffering.availablePackages) {
+          debugPrint("   📦 Package: ${package.identifier}");
+          debugPrint("      - Type: ${package.packageType.name}");
+          debugPrint("      - Product ID: ${package.storeProduct.identifier}");
+          debugPrint("      - Price: ${package.storeProduct.priceString}");
+          debugPrint("      - Title: ${package.storeProduct.title}");
+        }
+        
+        // Log all products in the offering
+        if (targetOffering.availablePackages.isEmpty) {
+          debugPrint("⚠️ Offering '${targetOffering.identifier}' exists but has no packages");
+          debugPrint("💡 This usually means:");
+          debugPrint("   - Products in RevenueCat don't match App Store Connect");
+          debugPrint("   - Products are not yet approved in App Store Connect");
+          debugPrint("   - Bundle ID mismatch between RevenueCat and App Store Connect");
+        }
+      } else {
+        debugPrint("❌ No offering found with identifier 'unlimited' or 'default'");
+        debugPrint("📋 Available offerings: ${offerings.all.keys.toList()}");
+      }
 
       if (targetOffering != null && targetOffering.availablePackages.isNotEmpty) {
         _packages = targetOffering.availablePackages;
@@ -163,13 +191,21 @@ class PurchaseProvider extends GetxController {
         errorMessage = null;
       } else {
         debugPrint("❌ Offering exists but no packages available");
-        errorMessage = "No subscription offers available";
+        errorMessage = "No subscription packages available. Verify products in App Store Connect.";
         _packages = [];
       }
       update();
-    } catch (e) {
+    } catch (e, stackTrace) {
       debugPrint("❌ RevenueCat _loadOfferings error: $e");
-      errorMessage = "Check your network connection.";
+      debugPrint("📚 Stack trace: $stackTrace");
+      
+      // More detailed error information
+      if (e.toString().contains('OfferingsManager.Error error 1')) {
+        errorMessage = "Products not found in App Store Connect. Check product IDs and approval status.";
+      } else {
+        errorMessage = "Check your network connection.";
+      }
+      
       _packages = [];
       update();
     }

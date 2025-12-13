@@ -26,32 +26,32 @@
 	<string>$(FLUTTER_BUILD_NUMBER)</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
-	<key>NSCameraUsageDescription</key>
-	<string>Cette application a besoin d'accéder à la caméra pour identifier les insectes.</string>
-	<key>NSMicrophoneUsageDescription</key>
-	<string>Cette application n'utilise pas le microphone.</string>
-	<key>NSPhotoLibraryAddUsageDescription</key>
-	<string>Cette application a besoin d'accéder à la galerie pour sauvegarder des photos d'insectes.</string>
-	<key>NSPhotoLibraryUsageDescription</key>
-	<string>Cette application a besoin d'accéder à la galerie pour sélectionner des photos d'insectes.</string>
-	<key>PHPhotoLibraryPreventAutomaticLimitedAccessAlert</key>
-	<true/>
-	<key>NSCalendarsUsageDescription</key>
-	<string>This app does not use the calendar. This permission may be required by third-party libraries.</string>
-	<key>NSContactsUsageDescription</key>
-	<string>This app does not use contacts. This permission may be required by third-party libraries.</string>
 	<key>NSAppleMusicUsageDescription</key>
 	<string>This app does not use Apple Music. This permission may be required by third-party libraries.</string>
-	<key>NSMotionUsageDescription</key>
-	<string>This app does not use motion sensors. This permission may be required by third-party libraries.</string>
-	<key>NSSpeechRecognitionUsageDescription</key>
-	<string>This app does not use speech recognition. This permission may be required by third-party libraries.</string>
-	<key>NSLocationWhenInUseUsageDescription</key>
-	<string>This app does not use location services. This permission may be required by third-party libraries.</string>
-	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
-	<string>This app does not use location services. This permission may be required by third-party libraries.</string>
 	<key>NSBluetoothAlwaysUsageDescription</key>
 	<string>This app does not use Bluetooth. This permission may be required by third-party libraries.</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>This app does not use the calendar. This permission may be required by third-party libraries.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>This app needs access to the camera to identify insects.</string>
+	<key>NSContactsUsageDescription</key>
+	<string>This app does not use contacts. This permission may be required by third-party libraries.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>This app does not use location services. This permission may be required by third-party libraries.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>This app does not use location services. This permission may be required by third-party libraries.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>This app does not use the microphone.</string>
+	<key>NSMotionUsageDescription</key>
+	<string>This app does not use motion sensors. This permission may be required by third-party libraries.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>This app needs access to the photo library to save insect photos.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>This app needs access to the photo library to select insect photos.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>This app does not use speech recognition. This permission may be required by third-party libraries.</string>
+	<key>PHPhotoLibraryPreventAutomaticLimitedAccessAlert</key>
+	<true/>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
 	<key>UILaunchStoryboardName</key>

@@ -1,7 +1,6 @@
 import 'package:get/get.dart';
 import 'package:permission_handler/permission_handler.dart';
 import '../../core/utils/logger.dart';
-import '../../ui/widgets/permission_dialog.dart';
 
 /// Service dédié à la gestion des permissions
 /// Responsabilité unique : gestion centralisée de toutes les permissions
@@ -36,12 +35,12 @@ class PermissionService extends GetxService {
 
       Logger.info('Camera permission: ${_statusToString(status)}');
 
-      // Si la permission est refusée de manière permanente, afficher le dialog
+      // Note: We do not show a dialog when permission is permanently denied
+      // as per Apple guidelines - we respect the user's decision
       if (status == PermissionStatus.permanentlyDenied) {
         Logger.warning(
           'Camera permission permanently denied - user needs to enable it manually in settings',
         );
-        await _showPermissionPermanentlyDeniedDialog('camera');
       }
 
       return hasCameraPermission.value;
@@ -86,12 +85,12 @@ class PermissionService extends GetxService {
 
       Logger.info('Photos permission: ${_statusToString(status)}');
 
-      // Si la permission est refusée de manière permanente, afficher le dialog
+      // Note: We do not show a dialog when permission is permanently denied
+      // as per Apple guidelines - we respect the user's decision
       if (status == PermissionStatus.permanentlyDenied) {
         Logger.warning(
           'Photos permission permanently denied - user needs to enable it manually in settings',
         );
-        await _showPermissionPermanentlyDeniedDialog('photos');
       }
 
       return hasPhotosPermission.value;
@@ -231,14 +230,5 @@ class PermissionService extends GetxService {
       default:
         return 'unknown';
     }
-  }
-
-  /// Affiche le dialog pour permission refusée de manière permanente
-  Future<void> _showPermissionPermanentlyDeniedDialog(
-    String permissionType,
-  ) async {
-    await PermissionDialog.showPermissionPermanentlyDenied(
-      permissionType: permissionType,
-    );
   }
 }
