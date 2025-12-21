@@ -20,7 +20,7 @@ Cette erreur signifie que RevenueCat ne peut pas récupérer les produits depuis
 - Vérifiez les espaces et caractères spéciaux
 
 ### 3. Bundle ID mismatch
-- Bundle ID actuel : `com.bug.finder`
+- Bundle ID actuel : `com.bug.finder.ai`
 - Vérifiez que ce Bundle ID correspond à celui configuré dans :
   - App Store Connect
   - RevenueCat dashboard
@@ -39,7 +39,7 @@ Cette erreur signifie que RevenueCat ne peut pas récupérer les produits depuis
 
 1. Allez dans App Store Connect → Votre app → Fonctionnalités → Achats intégrés
 2. Vérifiez que vos produits sont créés et dans l'état **"Prêt à soumettre"**
-3. Notez les **Product IDs exacts** (ex: `com.bug.finder.weekly`, `com.bug.finder.yearly`)
+3. Notez les **Product IDs exacts** (ex: `com.bug.finder.ai.weekly`, `com.bug.finder.ai.yearly`)
 
 ### Solution 2 : Vérifier RevenueCat Dashboard
 
@@ -63,14 +63,14 @@ Cette erreur signifie que RevenueCat ne peut pas récupérer les produits depuis
 
 Dans Xcode :
 1. Sélectionnez le projet → Target → General
-2. Vérifiez que le Bundle Identifier est `com.bug.finder`
+2. Vérifiez que le Bundle Identifier est `com.bug.finder.ai`
 3. Vérifiez que c'est le même dans App Store Connect
 
 ## Checklist de vérification
 
 - [ ] Produits créés dans App Store Connect avec état "Prêt à soumettre"
 - [ ] Product IDs dans RevenueCat correspondent exactement à App Store Connect
-- [ ] Bundle ID correspond (`com.bug.finder`)
+- [ ] Bundle ID correspond (`com.bug.finder.ai`)
 - [ ] Produits ajoutés à l'offering "unlimited" dans RevenueCat
 - [ ] Package Types corrects ($WEEKLY et $ANNUAL)
 - [ ] Fichier StoreKit Configuration créé pour les tests (optionnel mais recommandé)

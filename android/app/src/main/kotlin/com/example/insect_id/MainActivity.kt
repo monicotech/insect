@@ -1,4 +1,4 @@
-package com.bug.finder
+package com.bug.finder.ai
 
 import io.flutter.embedding.android.FlutterActivity
 
