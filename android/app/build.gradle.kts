@@ -16,7 +16,7 @@ if (keystoreFile.exists()) {
 
 android {
 
-    namespace = "com.bug.finder"
+    namespace = "com.bug.finder.ai"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -39,7 +39,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.bug.finder"
+        applicationId = "com.bug.finder.ai"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
