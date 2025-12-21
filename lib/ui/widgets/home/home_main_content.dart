@@ -67,6 +67,7 @@ class HomeMainContent extends StatelessWidget {
           // ✅ Vérifier d'abord si l'utilisateur est abonné (Pro Access)
           if (purchaseProvider.hasProAccess) {
             // Utilisateur abonné ou testeur → accès direct à la caméra
+            // Ne jamais vérifier freeTrialUsed si on a hasProAccess
             return Obx(() {
               if (controller.isCameraInitialized) {
                 return CameraPreviewWidget(
@@ -80,6 +81,7 @@ class HomeMainContent extends StatelessWidget {
           }
 
           // 🔥 FREE TRIAL CAMERA CHECK — un seul accès gratuit pour non-abonnés
+          // Seulement si pas d'accès Pro
           return Obx(() {
             if (controller.freeTrialUsed.value == true) {
               // Essai déjà consommé → paywall forcé

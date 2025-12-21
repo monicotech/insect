@@ -4,6 +4,7 @@ import 'package:get/get.dart';
 import 'package:insect_id/core/services/revenuecat_service.dart';
 import 'package:insect_id/core/theme/app_theme.dart';
 import 'package:insect_id/ui/screens/main_navigation.dart';
+import 'package:insect_id/controllers/home_controller.dart';
 
 class TesterModeDialog extends StatefulWidget {
   const TesterModeDialog({super.key});
@@ -36,6 +37,16 @@ class _TesterModeDialogState extends State<TesterModeDialog> {
 
     try {
       await _purchaseProvider.enableTesterMode();
+      
+      // Réinitialiser freeTrialUsed dans HomeController si disponible
+      try {
+        final homeController = Get.find<HomeController>();
+        homeController.resetFreeTrialUsed();
+      } catch (e) {
+        // HomeController n'est peut-être pas encore initialisé, ce n'est pas grave
+        debugPrint('HomeController not found, skipping freeTrialUsed reset: $e');
+      }
+      
       // Ferme le dialog
       if (Get.isDialogOpen == true) Get.back();
 

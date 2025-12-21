@@ -86,6 +86,8 @@ class PurchaseProvider extends GetxController {
   Future<void> enableTesterMode() async {
     isTesterMode = true;
     await _saveTesterMode();
+    // Réinitialiser le compteur gratuit quand on active le mode testeur
+    await _resetFreeCount();
     update();
     debugPrint("Tester mode enabled");
   }

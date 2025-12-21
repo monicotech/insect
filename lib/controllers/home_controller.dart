@@ -38,14 +38,26 @@ class HomeController extends GetxController {
   @override
   void onInit() {
     super.onInit();
-    freeTrialUsed.value = box.read('freeTrialUsed') ?? false;
     _initializeServices();
+    // Si on est en mode testeur, ne pas charger freeTrialUsed (ou le réinitialiser)
+    if (_purchaseProvider.hasProAccess) {
+      freeTrialUsed.value = false;
+      box.write('freeTrialUsed', false);
+    } else {
+      freeTrialUsed.value = box.read('freeTrialUsed') ?? false;
+    }
     _initializeCamera();
   }
 
   void markFreeTrialUsed() {
     freeTrialUsed.value = true;
     box.write('freeTrialUsed', true);
+  }
+
+  /// Réinitialise l'essai gratuit (utilisé quand on active le mode testeur)
+  void resetFreeTrialUsed() {
+    freeTrialUsed.value = false;
+    box.write('freeTrialUsed', false);
   }
 
   @override
